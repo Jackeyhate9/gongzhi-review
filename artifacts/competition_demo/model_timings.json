@@ -1,0 +1,13 @@
+{
+  "cold_start_ms": 0,
+  "parse_ms": 26015,
+  "windows_ocr_ms": 3550,
+  "unlimited_ocr_ms": 9203,
+  "rule_ms": 3,
+  "model_first_call_ms": 17740,
+  "ai_ms": 17740,
+  "report_ms": 3601,
+  "total_ms": 61736,
+  "process_memory_mb": 336.19,
+  "artifact_disk_free_gb": 248.89
+}

@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {
+      "text": "A-PLAN-001 architecture plan",
+      "bbox": [
+        45,
+        20,
+        260,
+        42
+      ],
+      "confidence": 0.92
+    },
+    {
+      "text": "scale 1:100",
+      "bbox": [
+        420,
+        310,
+        525,
+        334
+      ],
+      "confidence": 0.88
+    }
+  ]
+}

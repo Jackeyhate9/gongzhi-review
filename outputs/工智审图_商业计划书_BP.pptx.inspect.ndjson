@@ -1,0 +1,190 @@
+{"kind":"deck","id":"pr/t4cl98","name":"Deck"}
+{"kind":"layout","layoutId":"5c3ec69e-b57f-4366-bcf5-5107b3eccaea","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"45e7a3ff-4b5c-4505-aafd-ddc05bac15e9","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/a9zsj1","slide":1,"title":"商业计划书｜BUSINESS PLAN","textShapes":6}
+{"kind":"shape","id":"sh/29c7q98f","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/pcnqlo76","slide":1,"bbox":[48,42,155,5]}
+{"kind":"textbox","id":"sh/obepsjql","slide":1,"text":"商业计划书｜BUSINESS PLAN","textPreview":"商业计划书｜BUSINESS PLAN","textChars":19,"textLines":1,"bbox":[48,64,460,30]}
+{"kind":"textbox","id":"sh/f6l8fepo","slide":1,"text":"工智审图","textPreview":"工智审图","textChars":4,"textLines":1,"bbox":[48,176,610,108]}
+{"kind":"textbox","id":"sh/e5c7m98j","slide":1,"text":"让工业图纸预审可解释、可复核、可本地部署","textPreview":"让工业图纸预审可解释、可复核、可本地部署","textChars":20,"textLines":1,"bbox":[48,304,610,84]}
+{"kind":"textbox","id":"sh/183qh47u","slide":1,"text":"确定性规则给结论，AI 负责理解与解释，专业人员最终确认。","textPreview":"确定性规则给结论，AI 负责理解与解释，专业人员最终确认。","textChars":29,"textLines":1,"bbox":[48,414,570,80]}
+{"kind":"textbox","id":"sh/g7upojq9","slide":1,"text":"工业建设项目多专业 AI 辅助审图平台","textPreview":"工业建设项目多专业 AI 辅助审图平台","textChars":19,"textLines":1,"bbox":[48,594,600,34]}
+{"kind":"textbox","id":"sh/rilobups","slide":1,"text":"V0.1.0｜2026.07","textPreview":"V0.1.0｜2026.07","textChars":14,"textLines":1,"bbox":[48,642,330,24]}
+{"kind":"shape","id":"sh/6hs7ip87","slide":1,"bbox":[696,0,584,720]}
+{"kind":"shape","id":"sh/pgf25ozu","slide":1,"bbox":[696,0,584,720]}
+{"kind":"image","id":"im/nutcj6p8","slide":1,"name":"","alt":"公开建筑图纸样例","bbox":[696,0,584,720]}
+{"kind":"notes","id":"nt/a9zsj1","slide":1,"text":""}
+{"kind":"slide","id":"sl/txdmdm","slide":2,"title":"01｜行业痛点","textShapes":15}
+{"kind":"textbox","id":"sh/mlgra9o3","slide":2,"text":"01｜行业痛点","textPreview":"01｜行业痛点","textChars":7,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/987a54ne","slide":2,"text":"审图不是缺 AI，而是缺可追责的自动化闭环","textPreview":"审图不是缺 AI，而是缺可追责的自动化闭环","textChars":21,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/87y9cj6t","slide":2,"text":"传统流程的成本集中在重复核对、跨专业协调与证据回溯。","textPreview":"传统流程的成本集中在重复核对、跨专业协调与证据回溯。","textChars":26,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"shape","id":"sh/zi58zu5c","slide":2,"bbox":[48,232,355,330]}
+{"kind":"shape","id":"sh/yhwr6por","slide":2,"bbox":[462,232,355,330]}
+{"kind":"shape","id":"sh/lkna14ni","slide":2,"bbox":[876,232,356,330]}
+{"kind":"textbox","id":"sh/kje98z6x","slide":2,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[76,258,80,48]}
+{"kind":"textbox","id":"sh/be58vu5g","slide":2,"text":"重复检查耗时","textPreview":"重复检查耗时","textChars":6,"textLines":1,"bbox":[76,322,280,40]}
+{"kind":"textbox","id":"sh/adwr2pov","slide":2,"text":"图号、比例、标高、洞口与设备冲突等规则性问题，依赖人工逐张核对。","textPreview":"图号、比例、标高、洞口与设备冲突等规则性问题，依赖人工逐张核对。","textChars":32,"textLines":1,"bbox":[76,384,278,118]}
+{"kind":"textbox","id":"sh/0ji9k7qh","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[490,258,80,48]}
+{"kind":"textbox","id":"sh/lkradcr2","slide":2,"text":"跨专业信息割裂","textPreview":"跨专业信息割裂","textChars":7,"textLines":1,"bbox":[490,322,280,40]}
+{"kind":"textbox","id":"sh/yh0rix8b","slide":2,"text":"建筑、结构、电气图纸坐标与对象口径不统一，问题难以快速定位和复核。","textPreview":"建筑、结构、电气图纸坐标与对象口径不统一，问题难以快速定位和复核。","textChars":33,"textLines":1,"bbox":[490,384,278,118]}
+{"kind":"textbox","id":"sh/zi9sb29w","slide":2,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[904,258,80,48]}
+{"kind":"textbox","id":"sh/cvy9g7q5","slide":2,"text":"生成式结论难追责","textPreview":"生成式结论难追责","textChars":8,"textLines":1,"bbox":[904,322,290,40]}
+{"kind":"textbox","id":"sh/dg7a9srq","slide":2,"text":"单纯让大模型“看图下结论”缺少规则依据、证据切片与稳定重放能力。","textPreview":"单纯让大模型“看图下结论”缺少规则依据、证据切片与稳定重放能力。","textChars":32,"textLines":1,"bbox":[904,384,278,118]}
+{"kind":"textbox","id":"sh/qtgrex8f","slide":2,"text":"机会窗口：以规则引擎建立可信底座，再用本地 AI 降低理解与沟通成本。","textPreview":"机会窗口：以规则引擎建立可信底座，再用本地 AI 降低理解与沟通成本。","textChars":35,"textLines":1,"bbox":[48,604,1080,40]}
+{"kind":"textbox","id":"sh/bups729k","slide":2,"text":"项目内部资料｜2026-07-22","textPreview":"项目内部资料｜2026-07-22","textChars":17,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/wb2tsrqp","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"notes","id":"nt/txdmdm","slide":2,"text":""}
+{"kind":"slide","id":"sl/dqcpn6","slide":3,"title":"02｜产品方案","textShapes":11}
+{"kind":"textbox","id":"sh/6tkvuxgb","slide":3,"text":"02｜产品方案","textPreview":"02｜产品方案","textChars":7,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/tgvu5cfm","slide":3,"text":"把审图闭环收进一个工作台","textPreview":"把审图闭环收进一个工作台","textChars":12,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/sv2dw7y1","slide":3,"text":"图纸、问题和审查动作共用一条证据链。","textPreview":"图纸、问题和审查动作共用一条证据链。","textChars":18,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"textbox","id":"sh/fidc72xs","slide":3,"text":"统一入口","textPreview":"统一入口","textChars":4,"textLines":1,"bbox":[48,246,260,36]}
+{"kind":"textbox","id":"sh/eh4vyxg7","slide":3,"text":"PDF / PNG / DXF 解析，识别专业并抽取对象。","textPreview":"PDF / PNG / DXF 解析，识别专业并抽取对象。","textChars":29,"textLines":1,"bbox":[48,292,300,84]}
+{"kind":"textbox","id":"sh/1kvu9cfy","slide":3,"text":"可追溯结论","textPreview":"可追溯结论","textChars":5,"textLines":1,"bbox":[48,408,260,36]}
+{"kind":"textbox","id":"sh/gjmd07yd","slide":3,"text":"每个正式问题都保留规则、对象引用、bbox 与证据切片。","textPreview":"每个正式问题都保留规则、对象引用、bbox 与证据切片。","textChars":28,"textLines":1,"bbox":[48,454,300,100]}
+{"kind":"textbox","id":"sh/vm9cvixo","slide":3,"text":"人工闭环","textPreview":"人工闭环","textChars":4,"textLines":1,"bbox":[48,580,260,36]}
+{"kind":"textbox","id":"sh/ul0bmdg3","slide":3,"text":"确认、驳回、误报，并导出 HTML / PDF / DOCX。","textPreview":"确认、驳回、误报，并导出 HTML / PDF / DOCX。","textChars":31,"textLines":1,"bbox":[48,622,300,40]}
+{"kind":"shape","id":"sh/c3e9kvax","slide":3,"bbox":[380,220,852,430]}
+{"kind":"textbox","id":"sh/x4nqd0ri","slide":3,"text":"资料来源：browser-overlay.png 与 browser_verification.json","textPreview":"资料来源：browser-overlay.png 与 browser_verification.json","textChars":52,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/a1wrils7","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"image","id":"im/0ni907qd","slide":3,"name":"","geometry":"roundRect","alt":"工智审图三栏工作台","bbox":[394,234,824,402]}
+{"kind":"notes","id":"nt/dqcpn6","slide":3,"text":""}
+{"kind":"slide","id":"sl/ug2wkq","slide":4,"title":"03｜可信架构","textShapes":19}
+{"kind":"textbox","id":"sh/r6t4v6pc","slide":4,"text":"03｜可信架构","textPreview":"03｜可信架构","textChars":7,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/s72l4b6h","slide":4,"text":"确定性引擎守住结论边界，AI 放大审图人员能力","textPreview":"确定性引擎守住结论边界，AI 放大审图人员能力","textChars":23,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/d8bmxg72","slide":4,"text":"四层闭环形成可验证、可替换、可私有化的产品架构。","textPreview":"四层闭环形成可验证、可替换、可私有化的产品架构。","textChars":24,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"shape","id":"sh/ih03y1of","slide":4,"bbox":[132,382,978,1]}
+{"kind":"shape","id":"sh/3i94rmp0","slide":4,"bbox":[123,373,18,18]}
+{"kind":"shape","id":"sh/4jil0r6l","slide":4,"bbox":[449,373,18,18]}
+{"kind":"shape","id":"sh/5krmtw76","slide":4,"bbox":[775,373,18,18]}
+{"kind":"shape","id":"sh/2dknaloz","slide":4,"bbox":[1101,373,18,18]}
+{"kind":"shape","id":"sh/ned43qp4","slide":4,"bbox":[48,236,250,112]}
+{"kind":"shape","id":"sh/jmdwbal4","slide":4,"bbox":[374,236,250,112]}
+{"kind":"shape","id":"sh/il4v254j","slide":4,"bbox":[700,236,250,112]}
+{"kind":"shape","id":"sh/58ved03u","slide":4,"bbox":[1026,236,206,112]}
+{"kind":"textbox","id":"sh/4nmd4fm9","slide":4,"text":"01 解析与对象化","textPreview":"01 解析与对象化","textChars":9,"textLines":1,"bbox":[70,258,208,34]}
+{"kind":"textbox","id":"sh/radwfal0","slide":4,"text":"PDF / 图像 / DXF","textPreview":"PDF / 图像 / DXF","textChars":14,"textLines":1,"bbox":[70,300,208,26]}
+{"kind":"textbox","id":"sh/694v654f","slide":4,"text":"02 规则与几何","textPreview":"02 规则与几何","textChars":8,"textLines":1,"bbox":[396,258,208,34]}
+{"kind":"textbox","id":"sh/tcfehk36","slide":4,"text":"跨专业确定性检查","textPreview":"跨专业确定性检查","textChars":8,"textLines":1,"bbox":[396,300,208,26]}
+{"kind":"textbox","id":"sh/sb6d8fml","slide":4,"text":"03 AI 辅助","textPreview":"03 AI 辅助","textChars":8,"textLines":1,"bbox":[722,258,208,34]}
+{"kind":"textbox","id":"sh/fexwjulc","slide":4,"text":"OCR、核验、解释","textPreview":"OCR、核验、解释","textChars":9,"textLines":1,"bbox":[722,300,208,26]}
+{"kind":"textbox","id":"sh/edovapkr","slide":4,"text":"04 人工复核","textPreview":"04 人工复核","textChars":7,"textLines":1,"bbox":[1048,258,164,34]}
+{"kind":"textbox","id":"sh/a98z2toz","slide":4,"text":"签审边界清晰","textPreview":"签审边界清晰","textChars":6,"textLines":1,"bbox":[1048,300,164,26]}
+{"kind":"textbox","id":"sh/ba1gby5k","slide":4,"text":"核心护城河","textPreview":"核心护城河","textChars":5,"textLines":1,"bbox":[48,438,220,36]}
+{"kind":"textbox","id":"sh/cbah43mp","slide":4,"text":"规则可版本化","textPreview":"规则可版本化","textChars":6,"textLines":1,"bbox":[48,498,250,32]}
+{"kind":"textbox","id":"sh/xcjydona","slide":4,"text":"证据可重放","textPreview":"证据可重放","textChars":5,"textLines":1,"bbox":[374,498,250,32]}
+{"kind":"textbox","id":"sh/258fy9on","slide":4,"text":"模型可替换","textPreview":"模型可替换","textChars":5,"textLines":1,"bbox":[700,498,250,32]}
+{"kind":"textbox","id":"sh/36hg7e58","slide":4,"text":"部署可本地化","textPreview":"部署可本地化","textChars":6,"textLines":1,"bbox":[1026,498,206,32]}
+{"kind":"textbox","id":"sh/o7qh0j6t","slide":4,"text":"正式问题不由 LLM/VLM 凭空创建；模型失效时，规则引擎仍可运行。","textPreview":"正式问题不由 LLM/VLM 凭空创建；模型失效时，规则引擎仍可运行。","textChars":35,"textLines":1,"bbox":[48,574,1020,42]}
+{"kind":"textbox","id":"sh/p8zy9one","slide":4,"text":"资料来源：README、规则知识边界与验收审计","textPreview":"资料来源：README、规则知识边界与验收审计","textChars":23,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/m1szad47","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"notes","id":"nt/ug2wkq","slide":4,"text":""}
+{"kind":"slide","id":"sl/118hml","slide":5,"title":"04｜当前进展","textShapes":18}
+{"kind":"textbox","id":"sh/vqdsv69k","slide":5,"text":"04｜当前进展","textPreview":"04｜当前进展","textChars":7,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/gbmtoba5","slide":5,"text":"MVP 已跑通，关键结论均有证据","textPreview":"MVP 已跑通，关键结论均有证据","textChars":16,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/hcfaxgrq","slide":5,"text":"以下均为项目仓库中可复现的验收结果，不含预测数据。","textPreview":"以下均为项目仓库中可复现的验收结果，不含预测数据。","textChars":25,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"shape","id":"sh/idobqlsb","slide":5,"bbox":[48,238,270,300]}
+{"kind":"shape","id":"sh/3exszq9w","slide":5,"bbox":[352,238,270,300]}
+{"kind":"shape","id":"sh/4f6tsva1","slide":5,"bbox":[656,238,270,300]}
+{"kind":"shape","id":"sh/pgfa10rm","slide":5,"bbox":[960,238,272,300]}
+{"kind":"textbox","id":"sh/yhkrehsr","slide":5,"text":"39","textPreview":"39","textChars":2,"textLines":1,"bbox":[72,276,210,92]}
+{"kind":"textbox","id":"sh/jitsnm9c","slide":5,"text":"项测试通过","textPreview":"项测试通过","textChars":5,"textLines":1,"bbox":[72,382,210,34]}
+{"kind":"textbox","id":"sh/n61ore1g","slide":5,"text":"后端、集成与端到端验证","textPreview":"后端、集成与端到端验证","textChars":11,"textLines":1,"bbox":[72,434,210,58]}
+{"kind":"textbox","id":"sh/m58ni90v","slide":5,"text":"1.0","textPreview":"1.0","textChars":3,"textLines":1,"bbox":[376,276,210,92]}
+{"kind":"textbox","id":"sh/98j6tojm","slide":5,"text":"precision / recall","textPreview":"precision / recall","textChars":18,"textLines":1,"bbox":[376,382,220,34]}
+{"kind":"textbox","id":"sh/o7a5kji1","slide":5,"text":"受控 Demo：必检漏检为 0","textPreview":"受控 Demo：必检漏检为 0","textChars":15,"textLines":1,"bbox":[376,434,210,58]}
+{"kind":"textbox","id":"sh/z2hone1k","slide":5,"text":"20","textPreview":"20","textChars":2,"textLines":1,"bbox":[680,276,210,92]}
+{"kind":"textbox","id":"sh/e18ne90z","slide":5,"text":"条演示规则","textPreview":"条演示规则","textChars":5,"textLines":1,"bbox":[680,382,210,34]}
+{"kind":"textbox","id":"sh/14z6p4jq","slide":5,"text":"覆盖建筑、结构、电气","textPreview":"覆盖建筑、结构、电气","textChars":10,"textLines":1,"bbox":[680,434,210,58]}
+{"kind":"textbox","id":"sh/03q5gji5","slide":5,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[984,276,210,92]}
+{"kind":"textbox","id":"sh/ryxoju18","slide":5,"text":"类冻结输入","textPreview":"类冻结输入","textChars":5,"textLines":1,"bbox":[984,382,210,34]}
+{"kind":"textbox","id":"sh/qdonap03","slide":5,"text":"PDF / PNG / DXF","textPreview":"PDF / PNG / DXF","textChars":15,"textLines":1,"bbox":[984,434,210,58]}
+{"kind":"textbox","id":"sh/u9o7mp4v","slide":5,"text":"另已验证：12 项正式问题、HTML/PDF/DOCX 报告、本地 OCR、Ollama 文本与视觉链路。","textPreview":"另已验证：12 项正式问题、HTML/PDF/DOCX 报告、本地 OCR、Ollama 文本与视觉链路。","textChars":53,"textLines":1,"bbox":[48,574,1130,44]}
+{"kind":"textbox","id":"sh/faxovulg","slide":5,"text":"资料来源：README、smoke_report.json、acceptance_audit.json","textPreview":"资料来源：README、smoke_report.json、acceptance_audit.json","textChars":51,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/gb6pozm1","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"notes","id":"nt/118hml","slide":5,"text":""}
+{"kind":"slide","id":"sl/i8zgk5","slide":6,"title":"05｜市场切入","textShapes":18}
+{"kind":"textbox","id":"sh/kv2dwrud","slide":6,"text":"05｜市场切入","textPreview":"05｜市场切入","textChars":7,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/jutw3mts","slide":6,"text":"先切高价值、强本地化、可规则化的工业建设审图场景","textPreview":"先切高价值、强本地化、可规则化的工业建设审图场景","textChars":24,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/itkvuhc7","slide":6,"text":"不与 CAD/BIM 设计工具正面竞争，而是成为其上游预审与证据层。","textPreview":"不与 CAD/BIM 设计工具正面竞争，而是成为其上游预审与证据层。","textChars":34,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"shape","id":"sh/xsbe1cbm","slide":6,"bbox":[48,238,350,312]}
+{"kind":"shape","id":"sh/w7ids7u1","slide":6,"bbox":[465,238,350,312]}
+{"kind":"shape","id":"sh/v69cz2tg","slide":6,"bbox":[882,238,350,312]}
+{"kind":"textbox","id":"sh/a50vqxcb","slide":6,"text":"设计院 / 工程设计团队","textPreview":"设计院 / 工程设计团队","textChars":12,"textLines":1,"bbox":[76,270,292,44]}
+{"kind":"textbox","id":"sh/94ruxcbq","slide":6,"text":"价值主张","textPreview":"价值主张","textChars":4,"textLines":1,"bbox":[76,338,120,28]}
+{"kind":"textbox","id":"sh/83ido7u5","slide":6,"text":"出图前批量预检，减少返工与跨专业往返。","textPreview":"出图前批量预检，减少返工与跨专业往返。","textChars":19,"textLines":1,"bbox":[76,378,288,72]}
+{"kind":"textbox","id":"sh/i5gfa9cv","slide":6,"text":"首个产品包：专业规则模板 + 本地工作台","textPreview":"首个产品包：专业规则模板 + 本地工作台","textChars":20,"textLines":1,"bbox":[76,474,288,48]}
+{"kind":"textbox","id":"sh/j6pgjed0","slide":6,"text":"审图机构 / 第三方咨询","textPreview":"审图机构 / 第三方咨询","textChars":12,"textLines":1,"bbox":[493,270,292,44]}
+{"kind":"textbox","id":"sh/47yxcjul","slide":6,"text":"价值主张","textPreview":"价值主张","textChars":4,"textLines":1,"bbox":[493,338,120,28]}
+{"kind":"textbox","id":"sh/5s7ylov6","slide":6,"text":"把基础核对自动化，审图工程师聚焦高风险判断。","textPreview":"把基础核对自动化，审图工程师聚焦高风险判断。","textChars":22,"textLines":1,"bbox":[493,378,288,72]}
+{"kind":"textbox","id":"sh/u1wf6pcj","slide":6,"text":"首个产品包：证据链 + 人工复核 + 报告模板","textPreview":"首个产品包：证据链 + 人工复核 + 报告模板","textChars":23,"textLines":1,"bbox":[493,474,288,48]}
+{"kind":"textbox","id":"sh/v2pgfud4","slide":6,"text":"工业业主 / EPC","textPreview":"工业业主 / EPC","textChars":10,"textLines":1,"bbox":[910,270,292,44]}
+{"kind":"textbox","id":"sh/w3yx8zup","slide":6,"text":"价值主张","textPreview":"价值主张","textChars":4,"textLines":1,"bbox":[910,338,120,28]}
+{"kind":"textbox","id":"sh/h47yh4va","slide":6,"text":"在招采、设计变更和交付前建立统一质量门槛。","textPreview":"在招采、设计变更和交付前建立统一质量门槛。","textChars":21,"textLines":1,"bbox":[910,378,288,72]}
+{"kind":"textbox","id":"sh/mxwf2pcn","slide":6,"text":"首个产品包：私有部署 + 企业规则 + 项目归档","textPreview":"首个产品包：私有部署 + 企业规则 + 项目归档","textChars":24,"textLines":1,"bbox":[910,474,288,48]}
+{"kind":"textbox","id":"sh/7y5wbud8","slide":6,"text":"扩展路径：工业厂房 → 企业规则库 → 更多专业与 BIM/三维几何检查。","textPreview":"扩展路径：工业厂房 → 企业规则库 → 更多专业与 BIM/三维几何检查。","textChars":37,"textLines":1,"bbox":[48,596,1120,36]}
+{"kind":"textbox","id":"sh/bilcjqt0","slide":6,"text":"商业定位为建议方案；未引用外部市场规模数据","textPreview":"商业定位为建议方案；未引用外部市场规模数据","textChars":21,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/ahsvalsf","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"notes","id":"nt/i8zgk5","slide":6,"text":""}
+{"kind":"slide","id":"sl/47fmmb","slide":7,"title":"06｜商业模式","textShapes":18}
+{"kind":"textbox","id":"sh/7290belw","slide":7,"text":"06｜商业模式","textPreview":"06｜商业模式","textChars":7,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/83i1kjmh","slide":7,"text":"以私有化部署切入，用规则资产和专业模块形成持续收入","textPreview":"以私有化部署切入，用规则资产和专业模块形成持续收入","textChars":25,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/94rido32","slide":7,"text":"报价应随并发、专业范围、规则数量与集成深度配置。","textPreview":"报价应随并发、专业范围、规则数量与集成深度配置。","textChars":24,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"shape","id":"sh/u50jmt4n","slide":7,"bbox":[48,232,350,338]}
+{"kind":"shape","id":"sh/v690fyl8","slide":7,"bbox":[465,232,350,338]}
+{"kind":"shape","id":"sh/w721ojmt","slide":7,"bbox":[882,232,350,338]}
+{"kind":"textbox","id":"sh/h8biho3e","slide":7,"text":"私有化平台许可","textPreview":"私有化平台许可","textChars":7,"textLines":1,"bbox":[76,270,286,42]}
+{"kind":"textbox","id":"sh/itkjqt4z","slide":7,"text":"基础收入","textPreview":"基础收入","textChars":4,"textLines":1,"bbox":[76,326,180,28]}
+{"kind":"textbox","id":"sh/jutkjyl4","slide":7,"text":"本地部署、账号权限、项目台账、审查工作台与报告导出。","textPreview":"本地部署、账号权限、项目台账、审查工作台与报告导出。","textChars":26,"textLines":1,"bbox":[76,378,286,94]}
+{"kind":"textbox","id":"sh/rmlsfm1o","slide":7,"text":"按组织规模 / 并发 / 环境报价","textPreview":"按组织规模 / 并发 / 环境报价","textChars":17,"textLines":1,"bbox":[76,510,286,30]}
+{"kind":"textbox","id":"sh/qlcr61kj","slide":7,"text":"规则库与专业模块","textPreview":"规则库与专业模块","textChars":8,"textLines":1,"bbox":[493,270,286,42]}
+{"kind":"textbox","id":"sh/do3ahwju","slide":7,"text":"持续收入","textPreview":"持续收入","textChars":4,"textLines":1,"bbox":[493,326,180,28]}
+{"kind":"textbox","id":"sh/snu98r29","slide":7,"text":"企业规则版本、专业检查包、模板升级与规则审计。","textPreview":"企业规则版本、专业检查包、模板升级与规则审计。","textChars":23,"textLines":1,"bbox":[493,378,286,94]}
+{"kind":"textbox","id":"sh/3ilsbm1s","slide":7,"text":"年度订阅 / 升级维护","textPreview":"年度订阅 / 升级维护","textChars":11,"textLines":1,"bbox":[493,510,286,30]}
+{"kind":"textbox","id":"sh/ihsr2hk7","slide":7,"text":"实施与集成服务","textPreview":"实施与集成服务","textChars":7,"textLines":1,"bbox":[910,270,286,42]}
+{"kind":"textbox","id":"sh/5k3adwjy","slide":7,"text":"扩展收入","textPreview":"扩展收入","textChars":4,"textLines":1,"bbox":[910,326,180,28]}
+{"kind":"textbox","id":"sh/4ju94r2d","slide":7,"text":"历史图纸接入、流程对接、定制报告、规则共建与培训。","textPreview":"历史图纸接入、流程对接、定制报告、规则共建与培训。","textChars":25,"textLines":1,"bbox":[910,378,286,94]}
+{"kind":"textbox","id":"sh/ne5sn61w","slide":7,"text":"项目制交付 + 运维","textPreview":"项目制交付 + 运维","textChars":10,"textLines":1,"bbox":[910,510,286,30]}
+{"kind":"textbox","id":"sh/mdwbelkb","slide":7,"text":"原则：先卖“可信闭环”，再沉淀可复用规则资产，避免陷入一次性模型定制。","textPreview":"原则：先卖“可信闭环”，再沉淀可复用规则资产，避免陷入一次性模型定制。","textChars":35,"textLines":1,"bbox":[48,606,1120,36]}
+{"kind":"textbox","id":"sh/y90v6p4j","slide":7,"text":"商业模式为建议方案；未包含虚构价格或收入","textPreview":"商业模式为建议方案；未包含虚构价格或收入","textChars":20,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/ja9cfal4","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"notes","id":"nt/47fmmb","slide":7,"text":""}
+{"kind":"slide","id":"sl/bbhqlt","slide":8,"title":"07｜GTM 与路线图","textShapes":14}
+{"kind":"textbox","id":"sh/fa5svu58","slide":8,"text":"07｜GTM 与路线图","textPreview":"07｜GTM 与路线图","textChars":11,"textLines":1,"bbox":[48,36,600,24]}
+{"kind":"textbox","id":"sh/gbet4f6t","slide":8,"text":"用真实项目共建规则，三步完成从比赛 MVP 到行业产品","textPreview":"用真实项目共建规则，三步完成从比赛 MVP 到行业产品","textChars":27,"textLines":1,"bbox":[48,74,1184,72]}
+{"kind":"textbox","id":"sh/1cnaxkne","slide":8,"text":"建议以 2–3 家标杆客户的可量化试点作为商业化第一里程碑。","textPreview":"建议以 2–3 家标杆客户的可量化试点作为商业化第一里程碑。","textChars":30,"textLines":1,"bbox":[48,150,1120,44]}
+{"kind":"shape","id":"sh/2dwb6poz","slide":8,"bbox":[112,366,1030,1]}
+{"kind":"shape","id":"sh/3y5szu54","slide":8,"bbox":[103,357,18,18]}
+{"kind":"shape","id":"sh/ozet8z6p","slide":8,"bbox":[514,357,18,18]}
+{"kind":"shape","id":"sh/p0na14na","slide":8,"bbox":[925,357,18,18]}
+{"kind":"textbox","id":"sh/q1wba9ov","slide":8,"text":"0–6 个月","textPreview":"0–6 个月","textChars":6,"textLines":1,"bbox":[48,300,210,28]}
+{"kind":"textbox","id":"sh/b2ps3e5g","slide":8,"text":"试点验证","textPreview":"试点验证","textChars":4,"textLines":1,"bbox":[48,408,300,38]}
+{"kind":"textbox","id":"sh/fy14fal8","slide":8,"text":"脱敏真实图纸\n共建 30–50 条高频规则\n验证误报、漏报与节省工时","textPreview":"脱敏真实图纸 | 共建 30–50 条高频规则 | 验证误报、漏报与节省工时","textChars":34,"textLines":3,"bbox":[48,464,300,112]}
+{"kind":"textbox","id":"sh/exsnm54n","slide":8,"text":"6–12 个月","textPreview":"6–12 个月","textChars":7,"textLines":1,"bbox":[459,300,210,28]}
+{"kind":"textbox","id":"sh/10j6hk3e","slide":8,"text":"产品化","textPreview":"产品化","textChars":3,"textLines":1,"bbox":[459,408,300,38]}
+{"kind":"textbox","id":"sh/0za5ofmt","slide":8,"text":"规则 authoring 与版本审计\n企业权限、日志与部署工具\n建立标准交付包","textPreview":"规则 authoring 与版本审计 | 企业权限、日志与部署工具 | 建立标准交付包","textChars":39,"textLines":3,"bbox":[459,464,300,112]}
+{"kind":"textbox","id":"sh/rah4balw","slide":8,"text":"12–24 个月","textPreview":"12–24 个月","textChars":8,"textLines":1,"bbox":[870,300,210,28]}
+{"kind":"textbox","id":"sh/q98ni54r","slide":8,"text":"规模复制","textPreview":"规模复制","textChars":4,"textLines":1,"bbox":[870,408,300,38]}
+{"kind":"textbox","id":"sh/dwjmdk32","slide":8,"text":"专业插件与伙伴渠道\nBIM / IFC 深度解析\n形成行业规则生态","textPreview":"专业插件与伙伴渠道 | BIM / IFC 深度解析 | 形成行业规则生态","textChars":33,"textLines":3,"bbox":[870,464,300,112]}
+{"kind":"textbox","id":"sh/svq5kfmh","slide":8,"text":"时间表与规则数量为建议目标，需结合试点资源校准","textPreview":"时间表与规则数量为建议目标，需结合试点资源校准","textChars":23,"textLines":1,"bbox":[48,676,900,20]}
+{"kind":"textbox","id":"sh/bqlonulg","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1178,676,54,20]}
+{"kind":"notes","id":"nt/bbhqlt","slide":8,"text":""}
+{"kind":"slide","id":"sl/yegjnd","slide":9,"title":"08｜合作诉求","textShapes":12}
+{"kind":"shape","id":"sh/98v2d0f2","slide":9,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/m54j2lgr","slide":9,"bbox":[48,42,155,5]}
+{"kind":"textbox","id":"sh/n6d0bqxw","slide":9,"text":"08｜合作诉求","textPreview":"08｜合作诉求","textChars":7,"textLines":1,"bbox":[48,66,300,28]}
+{"kind":"textbox","id":"sh/wv618vet","slide":9,"text":"下一步不是训练一个更大的模型，","textPreview":"下一步不是训练一个更大的模型，","textChars":15,"textLines":1,"bbox":[48,154,1140,76]}
+{"kind":"textbox","id":"sh/xwf2h0fe","slide":9,"text":"而是拿到真实图纸与规则共建场景。","textPreview":"而是拿到真实图纸与规则共建场景。","textChars":16,"textLines":1,"bbox":[48,230,1140,76]}
+{"kind":"shape","id":"sh/a94j65wn","slide":9,"bbox":[48,370,350,172]}
+{"kind":"shape","id":"sh/vuxkfax8","slide":9,"bbox":[465,370,350,172]}
+{"kind":"shape","id":"sh/cz21wby9","slide":9,"bbox":[882,370,350,172]}
+{"kind":"textbox","id":"sh/d0bi5gfu","slide":9,"text":"标杆试点","textPreview":"标杆试点","textChars":4,"textLines":1,"bbox":[76,402,280,38]}
+{"kind":"textbox","id":"sh/l0z6p4ji","slide":9,"text":"2–3 家设计院、审图机构或工业业主","textPreview":"2–3 家设计院、审图机构或工业业主","textChars":18,"textLines":1,"bbox":[76,456,280,62]}
+{"kind":"textbox","id":"sh/kf6pwzix","slide":9,"text":"规则专家","textPreview":"规则专家","textChars":4,"textLines":1,"bbox":[493,402,280,38]}
+{"kind":"textbox","id":"sh/jexone1c","slide":9,"text":"共同沉淀专业规则、验收集与审计流程","textPreview":"共同沉淀专业规则、验收集与审计流程","textChars":17,"textLines":1,"bbox":[493,456,280,62]}
+{"kind":"textbox","id":"sh/ydo7u907","slide":9,"text":"产业与资金合作","textPreview":"产业与资金合作","textChars":7,"textLines":1,"bbox":[910,402,280,38]}
+{"kind":"textbox","id":"sh/t4zqtoju","slide":9,"text":"支持产品化、合规评估与行业渠道建设","textPreview":"支持产品化、合规评估与行业渠道建设","textChars":17,"textLines":1,"bbox":[910,456,280,62]}
+{"kind":"textbox","id":"sh/s3qp0ji9","slide":9,"text":"工智审图｜把每一个问题变成可定位、可解释、可复核的工程证据。","textPreview":"工智审图｜把每一个问题变成可定位、可解释、可复核的工程证据。","textChars":30,"textLines":1,"bbox":[48,620,1120,34]}
+{"kind":"textbox","id":"sh/72h8re1o","slide":9,"text":"AI 辅助审图，不替代专业签审","textPreview":"AI 辅助审图，不替代专业签审","textChars":15,"textLines":1,"bbox":[48,670,550,20]}
+{"kind":"textbox","id":"sh/6187y903","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1178,670,54,20]}
+{"kind":"notes","id":"nt/yegjnd","slide":9,"text":""}

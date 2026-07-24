@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>工业厂房三专业审图 Demo - Review Report</title>
+  <style>
+    body { font-family: Arial, "Microsoft YaHei", sans-serif; margin: 32px; color: #172033; }
+    h1, h2 { margin-bottom: 8px; }
+    .notice { border-left: 4px solid #b45309; background: #fff7ed; padding: 12px; margin: 16px 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+    th, td { border: 1px solid #d5dbe5; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #eef2f7; }
+    .critical { color: #b91c1c; font-weight: bold; }
+    .high { color: #c2410c; font-weight: bold; }
+    .medium { color: #a16207; }
+    .low, .info { color: #475569; }
+    .evidence-img { width: 220px; border: 1px solid #cbd5e1; display: block; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>工智审图 Gongzhi Review - AI 辅助审图报告</h1>
+  <p>项目：工业厂房三专业审图 Demo</p>
+  <div class="notice">AI 检测结果仅作为设计校核与人工审图辅助，最终结论应由具备相应资格的专业人员确认。当前规则为 MVP 演示规则，不等同于正式规范条文。</div>
+
+  <h2>审查摘要</h2>
+  <p>本次审查发现 12 项结构化规则问题。AI 检测结果仅作为设计校核与人工审图辅助，最终结论应由具备相应资格的专业人员确认。</p>
+  <p>图纸：3；对象：31；规则：20；问题：12。</p>
+  <p>等级统计：{'high': 7, 'critical': 1, 'medium': 3, 'low': 1}</p>
+
+  <h2>图纸范围</h2>
+  <table><tr><th>专业</th><th>图名</th><th>图号</th><th>AI 抽取</th><th>文件</th></tr>
+  
+  <tr>
+    <td>architecture</td>
+    <td>工业厂房建筑平面图</td>
+    <td>缺失</td>
+    <td>
+      
+      
+    </td>
+    <td>E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg</td>
+  </tr>
+  
+  <tr>
+    <td>structure</td>
+    <td>工业厂房结构平面图</td>
+    <td>S-PLAN-001</td>
+    <td>
+      
+      
+    </td>
+    <td>E:/Documents/工程/data/demo_project/structure/structure_plan.svg</td>
+  </tr>
+  
+  <tr>
+    <td>electrical</td>
+    <td>工业厂房电气平面图</td>
+    <td>E-PLAN-001</td>
+    <td>
+      
+      
+    </td>
+    <td>E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg</td>
+  </tr>
+  
+  </table>
+
+  <h2>执行规则</h2>
+  <table><tr><th>规则</th><th>名称</th><th>边界说明</th></tr>
+  
+  <tr><td>DEMO-QUALITY-SHEET-NUMBER-001</td><td>图号必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-TITLE-001</td><td>图名必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-DISCIPLINE-001</td><td>专业识别检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-SCALE-001</td><td>比例必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-VERSION-001</td><td>版本号必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-DUPLICATE-SHEET-001</td><td>图纸重复检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-GRID-001</td><td>建筑结构轴网一致性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-OPENING-001</td><td>建筑结构洞口一致性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-COLUMN-DOOR-001</td><td>结构柱与建筑门洞冲突</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-ELEC-DOOR-001</td><td>电气设备与门开启范围冲突</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-ELEC-EQUIP-ID-001</td><td>电气设备编号唯一性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-ELEC-EQUIP-MODEL-001</td><td>电气设备型号必填</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-ELEVATION-001</td><td>跨专业标高一致性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-ELEC-STRUCT-001</td><td>电气对象与结构构件冲突</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-ARCH-DOOR-WIDTH-001</td><td>门洞最小宽度演示检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-MATERIAL-REQUIRED-001</td><td>材料字段必填</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-LOW-CONFIDENCE-001</td><td>低置信度转人工复核</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-IFC-PROJECT-001</td><td>IFC 项目信息基础检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-IFC-SPATIAL-001</td><td>IFC 空间层级基础检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-IFC-COMPONENT-001</td><td>IFC 构件数量基础检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  </table>
+
+  <h2>问题详情</h2>
+  <table><tr><th>ID</th><th>等级</th><th>问题</th><th>规则</th><th>图纸</th><th>定位</th><th>状态</th><th>证据与 AI 辅助核验</th></tr>
+  
+  <tr>
+    <td>ISS-DEMO-QUALITY-SHEET-NUMBER-001-81208</td>
+    <td class="high">high</td>
+    <td>工业厂房建筑平面图图号缺失<br>图纸元数据字段 `sheet_number` 未填写。<br><strong>AI 解释：</strong>工业厂房建筑平面图图号缺失，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-QUALITY-SHEET-NUMBER-001</td>
+    <td>A-PLAN-001</td>
+    <td>[700.0, 490.0, 840.0, 525.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [700.0, 490.0, 840.0, 525.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-QUALITY-SHEET-NUMBER-001-81208-1.svg" alt="Evidence EV-DEMO-QUALITY-SHEET-NUMBER-001-0"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-QUALITY-SHEET-NUMBER-001-81208-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-GRID-001-25802</td>
+    <td class="high">high</td>
+    <td>建筑与结构轴网编号不一致<br>结构轴网编号未能与建筑轴网集合一致。<br><strong>AI 解释：</strong>建筑与结构轴网编号不一致，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-GRID-001</td>
+    <td>S-PLAN-001</td>
+    <td>[380.0, 80.0, 390.0, 520.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [380.0, 80.0, 390.0, 520.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-GRID-001-25802-1.svg" alt="Evidence EV-DEMO-COORD-GRID-001-1"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-GRID-001-25802-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-OPENING-001-39739</td>
+    <td class="high">high</td>
+    <td>建筑洞口未在结构图体现<br>建筑洞口 OP-1 未匹配到结构洞口。<br><strong>AI 解释：</strong>建筑洞口未在结构图体现，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-OPENING-001</td>
+    <td>A-PLAN-001</td>
+    <td>[500.0, 90.0, 560.0, 120.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [500.0, 90.0, 560.0, 120.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-OPENING-001-39739-1.svg" alt="Evidence EV-DEMO-COORD-OPENING-001-1"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-OPENING-001-39739-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-COLUMN-DOOR-001-84392</td>
+    <td class="critical">critical</td>
+    <td>结构柱与建筑门洞冲突<br>结构柱 KZ-1 与建筑门洞 D-101 平面范围重叠。<br><strong>AI 解释：</strong>结构柱与建筑门洞冲突，风险等级为 critical，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-COLUMN-DOOR-001</td>
+    <td>S-PLAN-001, A-PLAN-001</td>
+    <td>[260.0, 492.0, 330.0, 555.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [260.0, 492.0, 330.0, 555.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-COLUMN-DOOR-001-84392-1.svg" alt="Evidence EV-DEMO-COORD-COLUMN-DOOR-001-2"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-COLUMN-DOOR-001-84392-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-ELEC-DOOR-001-90468</td>
+    <td class="high">high</td>
+    <td>配电箱位于门开启范围<br>设备 DB-1 与门 D-101 开启范围冲突。<br><strong>AI 解释：</strong>配电箱位于门开启范围，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-ELEC-DOOR-001</td>
+    <td>E-PLAN-001, A-PLAN-001</td>
+    <td>[275.0, 455.0, 320.0, 500.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [275.0, 455.0, 320.0, 500.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-DOOR-001-90468-1.svg" alt="Evidence EV-DEMO-COORD-ELEC-DOOR-001-2"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-DOOR-001-90468-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-ELEC-EQUIP-ID-001-56898</td>
+    <td class="medium">medium</td>
+    <td>电气设备编号重复<br>电气设备编号 M-1 出现 2 次。<br><strong>AI 解释：</strong>电气设备编号重复，风险等级为 medium，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-ELEC-EQUIP-ID-001</td>
+    <td>E-PLAN-001</td>
+    <td>[420.0, 210.0, 540.0, 255.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [420.0, 210.0, 540.0, 255.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-ID-001-56898-1.svg" alt="Evidence EV-DEMO-ELEC-EQUIP-ID-001-2"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-ID-001-56898-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-ELEC-EQUIP-MODEL-001-59952</td>
+    <td class="medium">medium</td>
+    <td>电气设备型号缺失<br>电气设备 M-1 缺少 型号。<br><strong>AI 解释：</strong>电气设备型号缺失，风险等级为 medium，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-ELEC-EQUIP-MODEL-001</td>
+    <td>E-PLAN-001</td>
+    <td>[420.0, 210.0, 455.0, 245.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [420.0, 210.0, 455.0, 245.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-MODEL-001-59952-1.svg" alt="Evidence EV-DEMO-ELEC-EQUIP-MODEL-001-1"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-MODEL-001-59952-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-ELEVATION-001-19558</td>
+    <td class="medium">medium</td>
+    <td>跨专业标高不一致<br>KZ-2 标高 0.3 与 1F 基准不一致。<br><strong>AI 解释：</strong>跨专业标高不一致，风险等级为 medium，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-ELEVATION-001</td>
+    <td>S-PLAN-001</td>
+    <td>[505.0, 210.0, 555.0, 260.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [505.0, 210.0, 555.0, 260.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEVATION-001-19558-1.svg" alt="Evidence EV-DEMO-COORD-ELEVATION-001-1"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEVATION-001-19558-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-ELEC-STRUCT-001-79835</td>
+    <td class="high">high</td>
+    <td>电气对象与结构构件冲突<br>电气对象 DB-1 与结构柱 KZ-1 冲突。<br><strong>AI 解释：</strong>电气对象与结构构件冲突，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-ELEC-STRUCT-001</td>
+    <td>E-PLAN-001, S-PLAN-001</td>
+    <td>[275.0, 455.0, 320.0, 500.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [275.0, 455.0, 320.0, 500.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-79835-1.svg" alt="Evidence EV-DEMO-COORD-ELEC-STRUCT-001-2"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-79835-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-ELEC-STRUCT-001-22261</td>
+    <td class="high">high</td>
+    <td>电气对象与结构构件冲突<br>电气对象 M-1 与结构柱 KZ-2 冲突。<br><strong>AI 解释：</strong>电气对象与结构构件冲突，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-ELEC-STRUCT-001</td>
+    <td>E-PLAN-001, S-PLAN-001</td>
+    <td>[505.0, 220.0, 540.0, 255.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [505.0, 220.0, 540.0, 255.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-22261-1.svg" alt="Evidence EV-DEMO-COORD-ELEC-STRUCT-001-2"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-22261-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-COORD-ELEC-STRUCT-001-42520</td>
+    <td class="high">high</td>
+    <td>电气对象与结构构件冲突<br>电气对象 EO-1 与结构柱 KZ-2 冲突。<br><strong>AI 解释：</strong>电气对象与结构构件冲突，风险等级为 high，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-COORD-ELEC-STRUCT-001</td>
+    <td>E-PLAN-001, S-PLAN-001</td>
+    <td>[505.0, 210.0, 555.0, 260.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [505.0, 210.0, 555.0, 260.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-42520-1.svg" alt="Evidence EV-DEMO-COORD-ELEC-STRUCT-001-2"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-42520-1.svg</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-ARCH-DOOR-WIDTH-001-4253</td>
+    <td class="low">low</td>
+    <td>门洞宽度低于演示阈值<br>门洞 D-101 宽度 750.0 小于演示阈值。<br><strong>AI 解释：</strong>门洞宽度低于演示阈值，风险等级为 low，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-ARCH-DOOR-WIDTH-001</td>
+    <td>A-PLAN-001</td>
+    <td>[250.0, 500.0, 325.0, 530.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [250.0, 500.0, 325.0, 530.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-ARCH-DOOR-WIDTH-001-4253-1.svg" alt="Evidence EV-DEMO-ARCH-DOOR-WIDTH-001-1"><br>区域切片：artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-ARCH-DOOR-WIDTH-001-4253-1.svg</td>
+  </tr>
+  
+  </table>
+</body>
+</html>

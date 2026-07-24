@@ -1,0 +1,10 @@
+GongzhiReviewLauncher.exe
+No model weights are bundled.
+No external test drawings are bundled.
+Runtime project root must contain src/, frontend/dist/, rules/, and local data directories.
+
+Excluded:
+- models/unlimited-ocr/*.gguf
+- Ollama model cache
+- data/external_test/*.pdf
+- artifacts/external_test/*.pdf

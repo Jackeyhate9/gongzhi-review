@@ -1,0 +1,3838 @@
+{
+  "native": [],
+  "windows_ocr": [
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        19.5,
+        64.5,
+        25.5,
+        73.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "M.E. RINKER, Sr. HALL",
+      "bbox": [
+        328.0,
+        260.0,
+        1584.0,
+        384.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SCHOOL OF BUILDING CONSTRUCTION",
+      "bbox": [
+        327.5,
+        387.0,
+        1586.5,
+        448.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "UNIVERSITY OF",
+      "bbox": [
+        424.5,
+        473.5,
+        699.5,
+        505.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FLORIDA",
+      "bbox": [
+        425.0,
+        513.0,
+        624.5,
+        553.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "100% CONSTRUCTI ON",
+      "bbox": [
+        323.0,
+        661.5,
+        1091.5,
+        721.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DOCUMENTS",
+      "bbox": [
+        323.0,
+        756.0,
+        800.0,
+        815.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        901.5,
+        1310.0,
+        910.5,
+        1318.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        940.5,
+        1335.0,
+        951.0,
+        1343.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DRAWING LIST",
+      "bbox": [
+        1698.5,
+        259.5,
+        1969.0,
+        288.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE",
+      "bbox": [
+        1702.0,
+        362.0,
+        1737.5,
+        374.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A001",
+      "bbox": [
+        1702.0,
+        387.0,
+        1735.0,
+        398.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "STRUCTURAL",
+      "bbox": [
+        2206.0,
+        360.0,
+        2294.5,
+        372.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE SHEET",
+      "bbox": [
+        1774.0,
+        386.5,
+        1870.0,
+        398.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "LAN DSCAPE",
+      "bbox": [
+        1702.5,
+        439.5,
+        1782.0,
+        451.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "L · 101",
+      "bbox": [
+        1701.5,
+        463.5,
+        1737.5,
+        475.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "L-102",
+      "bbox": [
+        1701.5,
+        482.0,
+        1739.5,
+        493.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "卜 101",
+      "bbox": [
+        1701.5,
+        500.0,
+        1733.0,
+        511.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "摔 102",
+      "bbox": [
+        1701.5,
+        518.0,
+        1734.5,
+        529.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "LAN D SCAP E PLAN",
+      "bbox": [
+        1774.0,
+        463.5,
+        1907.5,
+        475.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "LAN D SCAP E NOTES",
+      "bbox": [
+        1774.0,
+        482.0,
+        1920.5,
+        493.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "IRRIGATION PLAN",
+      "bbox": [
+        1774.0,
+        500.0,
+        1904.0,
+        511.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "IRRIGATION N OTES",
+      "bbox": [
+        1774.0,
+        518.0,
+        1916.5,
+        530.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SO ． 0",
+      "bbox": [
+        2205.5,
+        384.5,
+        2235.5,
+        396.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SI ． 0",
+      "bbox": [
+        2205.5,
+        403.0,
+        2235.5,
+        414.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S2 ， 0",
+      "bbox": [
+        2205.5,
+        421.0,
+        2235.5,
+        433.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S3 ． 0",
+      "bbox": [
+        2205.5,
+        439.5,
+        2235.5,
+        451.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S4 ． 0",
+      "bbox": [
+        2205.5,
+        457.5,
+        2235.5,
+        469.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S5 ． 0",
+      "bbox": [
+        2205.5,
+        475.5,
+        2235.5,
+        487.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S5 ． 1",
+      "bbox": [
+        2205.5,
+        494.0,
+        2233.5,
+        505.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S6 ． 0",
+      "bbox": [
+        2205.5,
+        512.0,
+        2235.5,
+        524.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S6 ． 1",
+      "bbox": [
+        2205.0,
+        530.5,
+        2233.5,
+        542.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S7 ． 0",
+      "bbox": [
+        2205.0,
+        548.5,
+        2235.5,
+        560.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "GENERAL NOTES",
+      "bbox": [
+        2277.5,
+        384.5,
+        2405.0,
+        396.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FOUNDATION / SLAB-ON-GRADE PLAN",
+      "bbox": [
+        2277.5,
+        403.0,
+        2556.5,
+        415.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "2ND FLOOR FRAMING PLAN",
+      "bbox": [
+        2277.5,
+        421.0,
+        2480.0,
+        433.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "3 RD FLOOR FRAMING PLAN",
+      "bbox": [
+        2277.5,
+        439.5,
+        2480.0,
+        451.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF FRAMING PLAN",
+      "bbox": [
+        2277.0,
+        457.5,
+        2436.5,
+        469.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TYP ℃ AL FOUNDATION DETAILS",
+      "bbox": [
+        2277.5,
+        475.5,
+        2510.5,
+        487.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FOUNDATION PARTIAL PLAN",
+      "bbox": [
+        2277.0,
+        494.0,
+        2486.0,
+        506.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TYP ℃ AL FRAMING DETAILS",
+      "bbox": [
+        2277.0,
+        512.5,
+        2480.5,
+        524.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF FRAMING DETAILS",
+      "bbox": [
+        2277.0,
+        530.5,
+        2460.0,
+        542.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SCREEN WALL ELEVATIONS",
+      "bbox": [
+        2277.0,
+        549.0,
+        2483.5,
+        560.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ARCH ITECTURAL",
+      "bbox": [
+        1702.0,
+        571.5,
+        1813.5,
+        583.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "R ， SR ， sc",
+      "bbox": [
+        2853.5,
+        86.0,
+        2918.5,
+        104.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2840.0,
+        320.5,
+        2863.0,
+        336.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2840.5,
+        376.0,
+        2863.0,
+        393.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2840.0,
+        455.0,
+        2862.5,
+        471.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2840.0,
+        537.0,
+        2862.0,
+        553.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2840.0,
+        576.0,
+        2862.5,
+        593.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101",
+      "bbox": [
+        1702.0,
+        598.5,
+        1735.0,
+        610.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101 ． 2",
+      "bbox": [
+        1702.0,
+        616.5,
+        1749.5,
+        628.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101 ． 3",
+      "bbox": [
+        1702.0,
+        635.0,
+        1749.5,
+        646.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A102",
+      "bbox": [
+        1702.0,
+        653.0,
+        1737.0,
+        664.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A103",
+      "bbox": [
+        1702.0,
+        671.0,
+        1737.0,
+        682.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "AI 04",
+      "bbox": [
+        1702.0,
+        689.0,
+        1737.0,
+        700.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A107",
+      "bbox": [
+        1702.0,
+        707.0,
+        1737.0,
+        718.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "AI 08",
+      "bbox": [
+        1702.0,
+        725.0,
+        1737.0,
+        737.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A151",
+      "bbox": [
+        1702.0,
+        743.5,
+        1735.0,
+        755.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A152",
+      "bbox": [
+        1702.0,
+        761.5,
+        1737.0,
+        773.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A201",
+      "bbox": [
+        1702.0,
+        779.5,
+        1735.0,
+        791.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A202",
+      "bbox": [
+        1702.0,
+        797.5,
+        1736.5,
+        809.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A203",
+      "bbox": [
+        1702.0,
+        815.5,
+        1736.5,
+        827.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A301",
+      "bbox": [
+        1701.5,
+        833.5,
+        1735.0,
+        845.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A401",
+      "bbox": [
+        1701.5,
+        851.5,
+        1735.0,
+        863.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A402",
+      "bbox": [
+        1701.5,
+        868.5,
+        1736.5,
+        881.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A403",
+      "bbox": [
+        1701.5,
+        887.5,
+        1736.5,
+        899.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A404",
+      "bbox": [
+        1701.5,
+        906.0,
+        1736.5,
+        917.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A405",
+      "bbox": [
+        1701.5,
+        924.0,
+        1736.5,
+        935.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A501",
+      "bbox": [
+        1701.5,
+        942.0,
+        1734.5,
+        953.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A502",
+      "bbox": [
+        1701.5,
+        960.0,
+        1736.5,
+        971.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A503",
+      "bbox": [
+        1701.5,
+        978.0,
+        1736.5,
+        989.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A504",
+      "bbox": [
+        1701.5,
+        996.5,
+        1736.5,
+        1008.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A601",
+      "bbox": [
+        1701.5,
+        1014.5,
+        1734.5,
+        1026.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A601 ， 2",
+      "bbox": [
+        1701.5,
+        1032.0,
+        1749.0,
+        1044.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A602",
+      "bbox": [
+        1701.5,
+        1050.5,
+        1736.5,
+        1062.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A603",
+      "bbox": [
+        1701.5,
+        1068.5,
+        1736.5,
+        1080.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A604",
+      "bbox": [
+        1701.5,
+        1086.5,
+        1736.5,
+        1098.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A605",
+      "bbox": [
+        1701.5,
+        1104.5,
+        1736.5,
+        1116.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A606",
+      "bbox": [
+        1701.5,
+        1122.5,
+        1736.5,
+        1134.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A607",
+      "bbox": [
+        1701.5,
+        1140.5,
+        1736.5,
+        1152.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A701",
+      "bbox": [
+        1701.5,
+        1159.0,
+        1734.5,
+        1170.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A702",
+      "bbox": [
+        1701.5,
+        1177.0,
+        1736.5,
+        1188.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A703",
+      "bbox": [
+        1701.5,
+        1195.0,
+        1736.5,
+        1206.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A704",
+      "bbox": [
+        1701.5,
+        1213.0,
+        1736.5,
+        1224.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A705",
+      "bbox": [
+        1701.5,
+        1231.0,
+        1736.5,
+        1242.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A801",
+      "bbox": [
+        1701.0,
+        1249.0,
+        1734.5,
+        1260.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A802",
+      "bbox": [
+        1701.5,
+        1267.0,
+        1736.5,
+        1279.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A803",
+      "bbox": [
+        1701.5,
+        1285.5,
+        1736.0,
+        1296.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A804",
+      "bbox": [
+        1701.5,
+        1303.5,
+        1736.5,
+        1315.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ARCHITECTURAL SITE PLAN",
+      "bbox": [
+        1774.0,
+        596.0,
+        1981.0,
+        608.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENLARGED SITE PLAN S AN D DETAILS",
+      "bbox": [
+        1774.0,
+        614.0,
+        2050.0,
+        626.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE DETAILS",
+      "bbox": [
+        1774.0,
+        632.5,
+        1874.0,
+        644.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & FI RST FLOOR PLANS",
+      "bbox": [
+        1774.0,
+        650.5,
+        2043.5,
+        662.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SECOND & THIRD FLOOR PLAN S",
+      "bbox": [
+        1774.0,
+        669.0,
+        2011.5,
+        680.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF PLANS",
+      "bbox": [
+        1774.0,
+        687.0,
+        1870.0,
+        699.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & F 《 RST FLOOR EGRESS PLANS",
+      "bbox": [
+        1774.0,
+        705.0,
+        2110.5,
+        717.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SECOND & THI RD FLOOR EGRESS PLANS",
+      "bbox": [
+        1774.0,
+        723.5,
+        2079.0,
+        735.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & F 丨 RST FLOOR CEI 凵 NG PLANS",
+      "bbox": [
+        1774.0,
+        741.5,
+        2108.0,
+        753.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SECOND & THIRD FLOOR CEI 凵 NG PLAN S",
+      "bbox": [
+        1774.0,
+        759.5,
+        2076.0,
+        771.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "BUILDING ELEVATIONS",
+      "bbox": [
+        1773.5,
+        778.0,
+        1942.5,
+        790.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "BUILDING ELEVATIONS",
+      "bbox": [
+        1773.5,
+        796.5,
+        1942.5,
+        808.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENLARGED BUILDING ELEVATIONS",
+      "bbox": [
+        1773.5,
+        814.5,
+        2029.5,
+        826.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "BUILDING SECTIONS",
+      "bbox": [
+        1773.5,
+        832.5,
+        1925.0,
+        844.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "WALL SECTIONS",
+      "bbox": [
+        1773.5,
+        851.0,
+        1895.5,
+        862.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "WALL SECTIONS",
+      "bbox": [
+        1773.5,
+        869.0,
+        1895.5,
+        881.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "WALL SECTIONS",
+      "bbox": [
+        1773.5,
+        887.0,
+        1895.5,
+        899.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENTRY CAN O PY SECTIONS & DETAILS",
+      "bbox": [
+        1773.5,
+        905.5,
+        2053.5,
+        917.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ATRIUM SECTIONS & DETAILS",
+      "bbox": [
+        1773.5,
+        923.5,
+        1993.5,
+        935.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "EXTERIOR DOOR & CURTAINWALL DETAILS",
+      "bbox": [
+        1773.5,
+        942.0,
+        2092.0,
+        954.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "EXTERIOR DOOR & CURTAINWALL DETAILS",
+      "bbox": [
+        1773.5,
+        960.0,
+        2092.0,
+        972.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "EXTERIOR DETAILS",
+      "bbox": [
+        1773.5,
+        978.5,
+        1916.0,
+        990.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROO F DETAILS",
+      "bbox": [
+        1773.5,
+        996.5,
+        1882.5,
+        1008.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENLARGED RESTROOM PLANS & ELEVATIONS",
+      "bbox": [
+        1773.5,
+        1014.5,
+        2113.0,
+        1026.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SHOWER PLANS, ELEVATIONS & CODE INFO",
+      "bbox": [
+        1773.5,
+        1033.0,
+        2099.5,
+        1046.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ATRIUM STAIR PLANS, SECTIONS & ELEVATIONS",
+      "bbox": [
+        1773.5,
+        1051.0,
+        2131.5,
+        1065.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "STAI R AN D ELEVATOR PLANS & SECTIONS",
+      "bbox": [
+        1773.5,
+        1069.5,
+        2086.5,
+        1081.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENLARGED INTER ℃ R ELEVATIONS",
+      "bbox": [
+        1773.5,
+        1087.5,
+        2029.5,
+        1099.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MILLWORK",
+      "bbox": [
+        1773.5,
+        1106.0,
+        1853.5,
+        1117.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CLASSROOM ELEVATIONS",
+      "bbox": [
+        1773.5,
+        1124.0,
+        1967.5,
+        1136.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MILLWORK SECTION DETAILS",
+      "bbox": [
+        1773.5,
+        1142.5,
+        1990.5,
+        1154.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PARTITION TYPES",
+      "bbox": [
+        1773.5,
+        1160.5,
+        1906.0,
+        1172.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "WALL & COLUMN DETAILS",
+      "bbox": [
+        1773.5,
+        1178.5,
+        1964.5,
+        1190.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLAN & WALL D ETAI LS",
+      "bbox": [
+        1773.5,
+        1197.0,
+        1937.5,
+        1209.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CEI 凵 NG & LOUVER DETAILS",
+      "bbox": [
+        1773.5,
+        1215.0,
+        1980.0,
+        1227.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CE!L!NC DETA!LS",
+      "bbox": [
+        1773.5,
+        1233.5,
+        1899.5,
+        1245.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FINISH SCHEDULE",
+      "bbox": [
+        1773.5,
+        1251.5,
+        1907.5,
+        1263.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "WINDOW TYPES & SCHEDULE",
+      "bbox": [
+        1773.5,
+        1270.0,
+        1993.0,
+        1281.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DOOR TYPES & SCHEDULE",
+      "bbox": [
+        1773.0,
+        1288.0,
+        1971.0,
+        1299.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SIGN DETAILS & SCHEDULE",
+      "bbox": [
+        1773.0,
+        1306.0,
+        1976.5,
+        1318.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL",
+      "bbox": [
+        2206.0,
+        626.0,
+        2292.0,
+        637.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2925.5,
+        105.5,
+        2935.0,
+        115.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2948.5,
+        136.5,
+        2958.5,
+        145.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2924.5,
+        540.5,
+        2939.5,
+        551.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2924.5,
+        568.5,
+        2939.0,
+        579.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2924.5,
+        595.5,
+        2939.5,
+        606.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2924.0,
+        638.0,
+        2939.5,
+        648.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0",
+      "bbox": [
+        2948.5,
+        716.0,
+        2963.5,
+        726.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "M-2",
+      "bbox": [
+        2205.0,
+        668.5,
+        2230.0,
+        680.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "M-3",
+      "bbox": [
+        2205.0,
+        686.5,
+        2230.0,
+        698.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "M-7",
+      "bbox": [
+        2205.0,
+        758.5,
+        2229.5,
+        770.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "M-8",
+      "bbox": [
+        2205.0,
+        776.5,
+        2229.5,
+        788.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "M-9",
+      "bbox": [
+        2205.0,
+        794.5,
+        2230.0,
+        806.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMBING",
+      "bbox": [
+        2206.0,
+        842.0,
+        2273.5,
+        853.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "P-2A",
+      "bbox": [
+        2204.5,
+        902.5,
+        2237.5,
+        914.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "P-3A",
+      "bbox": [
+        2204.5,
+        938.5,
+        2237.5,
+        950.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL SYMBOLS AN D ABBREVIATIONS",
+      "bbox": [
+        2277.5,
+        650.5,
+        2614.0,
+        662.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL FI RST FLOOR PLANS",
+      "bbox": [
+        2277.0,
+        668.5,
+        2532.5,
+        680.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL SECOND & THIRD FLOOR PLANS",
+      "bbox": [
+        2277.0,
+        687.0,
+        2618.0,
+        698.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL ROOF PLAN",
+      "bbox": [
+        2277.0,
+        705.0,
+        2466.0,
+        716.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL H OT WATER RISER D IAG RAM",
+      "bbox": [
+        2277.0,
+        723.0,
+        2594.0,
+        735.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL SCHEDULE SHEET",
+      "bbox": [
+        2277.0,
+        741.5,
+        2516.0,
+        753.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL DETAILS",
+      "bbox": [
+        2277.0,
+        759.5,
+        2441.5,
+        771.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL DETAILS",
+      "bbox": [
+        2277.0,
+        778.0,
+        2441.5,
+        789.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL PART P LAN S & SECTIONS",
+      "bbox": [
+        2277.0,
+        796.0,
+        2568.0,
+        808.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMBING SYMBOLS, NOTES, & DETAILS",
+      "bbox": [
+        2276.5,
+        866.0,
+        2577.0,
+        880.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMBING IST & 2ND FL. PLANS",
+      "bbox": [
+        2276.5,
+        884.5,
+        2514.0,
+        896.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMBING 1 ST & 2ND FL. PLANS ALTE RNATE 3",
+      "bbox": [
+        2276.5,
+        903.0,
+        2620.0,
+        914.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMBING 3RD FL. & ROOF PLAN",
+      "bbox": [
+        2276.5,
+        921.0,
+        2519.5,
+        932.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMB\\NG 3RD FL. & ROOF PLAN ALTERNATE 3",
+      "bbox": [
+        2276.5,
+        939.0,
+        2625.5,
+        951.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLUMBING SANITARY & WATE R RISER D IAG RAM",
+      "bbox": [
+        2276.5,
+        957.5,
+        2631.0,
+        969.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTRICAL",
+      "bbox": [
+        2205.5,
+        1005.0,
+        2286.0,
+        1016.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E001",
+      "bbox": [
+        2204.5,
+        1029.5,
+        2236.5,
+        1041.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E002",
+      "bbox": [
+        2204.5,
+        1047.5,
+        2238.0,
+        1059.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E003",
+      "bbox": [
+        2204.0,
+        1065.5,
+        2238.5,
+        1077.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E004",
+      "bbox": [
+        2204.5,
+        1083.5,
+        2238.5,
+        1095.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E005",
+      "bbox": [
+        2204.0,
+        1120.0,
+        2238.0,
+        1131.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E006",
+      "bbox": [
+        2204.0,
+        1138.0,
+        2238.5,
+        1150.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E007",
+      "bbox": [
+        2204.0,
+        1156.5,
+        2238.0,
+        1168.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "EI 02L",
+      "bbox": [
+        2204.0,
+        1174.5,
+        2246.5,
+        1186.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E102P",
+      "bbox": [
+        2204.0,
+        1192.5,
+        2248.0,
+        1204.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "EI 03L",
+      "bbox": [
+        2204.0,
+        1210.5,
+        2246.5,
+        1222.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E103P",
+      "bbox": [
+        2204.0,
+        1246.5,
+        2248.0,
+        1258.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "E104P",
+      "bbox": [
+        2204.0,
+        1264.5,
+        2248.0,
+        1276.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL SYMBOL 凵 ST",
+      "bbox": [
+        2276.5,
+        1029.5,
+        2471.5,
+        1041.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL DETAILS",
+      "bbox": [
+        2276.5,
+        1047.5,
+        2435.0,
+        1059.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL ONE 凵 NE D IAG RAM",
+      "bbox": [
+        2276.0,
+        1066.0,
+        2517.0,
+        1077.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "凵 GHTING & POWER RISER DIAGRAM & PAN E L",
+      "bbox": [
+        2276.0,
+        1084.0,
+        2614.5,
+        1095.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SCHEDULE",
+      "bbox": [
+        2276.0,
+        1102.5,
+        2357.5,
+        1114.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "凵 GHTING FIXTURE SCHEDULE",
+      "bbox": [
+        2276.0,
+        1120.0,
+        2501.0,
+        1132.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FIRE ALARM RISER DIAGRAM",
+      "bbox": [
+        2276.0,
+        1138.5,
+        2489.5,
+        1150.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PANEL SCHEDULE",
+      "bbox": [
+        2276.0,
+        1157.0,
+        2410.5,
+        1168.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL FIRST FLOOR 凵 GHTING PLAN",
+      "bbox": [
+        2276.0,
+        1175.0,
+        2590.5,
+        1186.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL F 《 RST FLOOR POWER PLAN",
+      "bbox": [
+        2276.0,
+        1193.0,
+        2576.0,
+        1205.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL SECOND & THIRD FLOOR 凵 GHTING",
+      "bbox": [
+        2276.0,
+        1211.5,
+        2632.5,
+        1223.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PLAN",
+      "bbox": [
+        2276.0,
+        1229.5,
+        2314.0,
+        1241.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL SECOND & THIRD FLOOR POWER PLAN",
+      "bbox": [
+        2276.0,
+        1247.5,
+        2661.5,
+        1259.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL ROOF POWER PLAN",
+      "bbox": [
+        2276.0,
+        1266.0,
+        2519.5,
+        1278.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "RADON PROTECTION",
+      "bbox": [
+        1702.5,
+        1369.5,
+        1839.5,
+        1381.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "RP101",
+      "bbox": [
+        1701.0,
+        1394.0,
+        1744.0,
+        1405.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "RP102",
+      "bbox": [
+        1701.0,
+        1412.0,
+        1746.0,
+        1423.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "RP103",
+      "bbox": [
+        1701.0,
+        1430.0,
+        1746.5,
+        1441.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "RP104",
+      "bbox": [
+        1701.0,
+        1448.0,
+        1746.0,
+        1459.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "S LAB ON G RAD E PLAN",
+      "bbox": [
+        1773.5,
+        1394.0,
+        1938.5,
+        1405.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & F 《 RST FLOOR PLAN",
+      "bbox": [
+        1773.5,
+        1412.0,
+        2032.0,
+        1423.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SECOND & THIRD FLOOR PLAN",
+      "bbox": [
+        1773.5,
+        1430.0,
+        2000.5,
+        1442.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROO F PLAN",
+      "bbox": [
+        1773.5,
+        1448.5,
+        1858.5,
+        1460.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DRAWI NGS IN SITE & SITE UTILITIES PACKAGE",
+      "bbox": [
+        1697.0,
+        1629.5,
+        2553.0,
+        1658.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "(SEPARATE PACKAGE)",
+      "bbox": [
+        1697.0,
+        1665.5,
+        2086.5,
+        1697.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FIRE PROTECTION",
+      "bbox": [
+        2205.0,
+        1321.0,
+        2324.0,
+        1333.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FIRE PROTECTION SYMBOLS, NOTES, & DETAILS",
+      "bbox": [
+        2276.0,
+        1345.0,
+        2635.0,
+        1358.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FIRE PROTECTION F I RST FLOOR PLANS",
+      "bbox": [
+        2276.0,
+        1363.5,
+        2569.5,
+        1375.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FIRE PROTECTION SECOND & THIRD FLOOR PLANS",
+      "bbox": [
+        2276.0,
+        1381.5,
+        2654.5,
+        1393.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE UTILITIES",
+      "bbox": [
+        2201.5,
+        1735.5,
+        2295.5,
+        1747.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "001",
+      "bbox": [
+        1697.5,
+        1737.5,
+        1720.0,
+        1749.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CIVIL",
+      "bbox": [
+        1698.0,
+        1776.0,
+        1731.0,
+        1788.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TSI 00",
+      "bbox": [
+        1697.5,
+        1801.0,
+        1741.5,
+        1812.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "Ts200",
+      "bbox": [
+        1697.5,
+        1819.0,
+        1741.5,
+        1831.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TS300",
+      "bbox": [
+        1697.5,
+        1837.5,
+        1741.5,
+        1849.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CI ． 0",
+      "bbox": [
+        1697.5,
+        1855.5,
+        1728.5,
+        1867.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "C2 ． 0",
+      "bbox": [
+        1697.5,
+        1874.0,
+        1728.5,
+        1885.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "C3 ． 0",
+      "bbox": [
+        1697.0,
+        1892.0,
+        1728.5,
+        1904.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "C4 ． 0",
+      "bbox": [
+        1697.0,
+        1910.5,
+        1728.5,
+        1922.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "C5 ． 0",
+      "bbox": [
+        1697.0,
+        1928.5,
+        1728.5,
+        1940.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "C6 ， 0",
+      "bbox": [
+        1697.0,
+        1946.5,
+        1728.5,
+        1958.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "COVE R SHEET",
+      "bbox": [
+        1769.5,
+        1737.5,
+        1877.5,
+        1749.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE S U RVEY",
+      "bbox": [
+        1769.5,
+        1801.0,
+        1869.0,
+        1812.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE SURVEY",
+      "bbox": [
+        1769.5,
+        1819.0,
+        1868.5,
+        1830.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE S U RVEY",
+      "bbox": [
+        1769.5,
+        1837.0,
+        1868.5,
+        1849.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CIVIL NOTES AND LEGEND",
+      "bbox": [
+        1769.5,
+        1855.5,
+        1964.5,
+        1867.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE DEMO 凵 TION",
+      "bbox": [
+        1769.5,
+        1873.5,
+        1899.5,
+        1885.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE DIMENSION PLAN",
+      "bbox": [
+        1769.5,
+        1892.0,
+        1934.5,
+        1903.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE PAVING, GRADING & DRAINAGE PLAN",
+      "bbox": [
+        1769.5,
+        1910.0,
+        2082.5,
+        1924.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE UTI 凵 TY PLAN",
+      "bbox": [
+        1769.0,
+        1928.5,
+        1905.5,
+        1940.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CIVIL DETAILS",
+      "bbox": [
+        1769.5,
+        1946.5,
+        1873.0,
+        1958.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SU-I",
+      "bbox": [
+        2200.5,
+        1760.0,
+        2232.5,
+        1771.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SU-2",
+      "bbox": [
+        2200.5,
+        1778.0,
+        2234.0,
+        1790.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ESU-I",
+      "bbox": [
+        2200.5,
+        1796.5,
+        2241.5,
+        1808.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ESU-2",
+      "bbox": [
+        2200.5,
+        1814.5,
+        2243.5,
+        1826.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE UTI 凵 TY DETAILS & SYMBOLS",
+      "bbox": [
+        2273.0,
+        1759.5,
+        2524.0,
+        1771.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SITE UTI 凵 TY PLAN",
+      "bbox": [
+        2272.5,
+        1778.0,
+        2409.0,
+        1789.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ELECTR ℃ AL SITE UTI 凵 TY PLAN",
+      "bbox": [
+        2272.5,
+        1796.0,
+        2505.5,
+        1808.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PARTIAL CAMPUS SITE PLAN",
+      "bbox": [
+        2272.5,
+        1814.0,
+        2483.5,
+        1826.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CRO)(TON COLLABORATIVE/",
+      "bbox": [
+        2766.5,
+        802.0,
+        2915.0,
+        818.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "GOULD EVANS ASSOCIATES",
+      "bbox": [
+        2766.5,
+        824.5,
+        2914.0,
+        839.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CROXTON COLLABORATIVE ARCHITECTS",
+      "bbox": [
+        2766.0,
+        861.0,
+        2928.0,
+        872.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "475 日 H AVENUE",
+      "bbox": [
+        2766.5,
+        883.0,
+        2839.5,
+        891.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "NEW 丫 ORK 》 1 17",
+      "bbox": [
+        2766.5,
+        895.0,
+        2853.0,
+        904.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL 212 ． 3 ， 19g3",
+      "bbox": [
+        2766.0,
+        908.5,
+        2842.0,
+        917.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 212 · 3 ． 27 的",
+      "bbox": [
+        2766.5,
+        919.5,
+        2842.5,
+        928.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "GOULD EVANS ASSOCIATES",
+      "bbox": [
+        2766.0,
+        943.0,
+        2877.0,
+        954.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "5 5 WEST CYPRESS STREET",
+      "bbox": [
+        2766.5,
+        962.0,
+        2881.0,
+        970.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TAMPA, 亂 弱 607",
+      "bbox": [
+        2766.0,
+        974.0,
+        2839.5,
+        983.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL 813 ． 288 ． 0729",
+      "bbox": [
+        2766.0,
+        988.5,
+        2841.5,
+        996.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 813 ． 288 ． 0231",
+      "bbox": [
+        2766.0,
+        999.5,
+        2841.5,
+        1007.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MEO 以 L ENGINEERS",
+      "bbox": [
+        2766.0,
+        1023.0,
+        2827.0,
+        1028.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "LEHR ASSOCIATES",
+      "bbox": [
+        2765.5,
+        1034.0,
+        2840.0,
+        1045.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "1 WEST 30TH STREET",
+      "bbox": [
+        2767.0,
+        1059.5,
+        2860.5,
+        1067.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "NEW R 10001 一 4 佣 2",
+      "bbox": [
+        2766.0,
+        1071.0,
+        2878.5,
+        1079.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL 212 ， 947 ． 8050",
+      "bbox": [
+        2765.5,
+        1085.0,
+        2842.0,
+        1093.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 212 ． 967 ， 2059",
+      "bbox": [
+        2766.0,
+        1095.5,
+        2842.5,
+        1104.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "STRUCTURßL ENGINEERS",
+      "bbox": [
+        2765.5,
+        1118.5,
+        2828.0,
+        1124.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "WALTER P. MOORE",
+      "bbox": [
+        2765.5,
+        1128.5,
+        2842.5,
+        1139.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "201 攣 ST KENNEDY BOULEVARD",
+      "bbox": [
+        2766.0,
+        1151.5,
+        2891.0,
+        1160.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TAMPA4 亂 33602",
+      "bbox": [
+        2765.5,
+        1163.0,
+        2839.5,
+        1172.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL 81J ， 221 ， 2424",
+      "bbox": [
+        2765.5,
+        1177.5,
+        2842.0,
+        1185.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 813 ． 221 ． 2289",
+      "bbox": [
+        2766.0,
+        1189.5,
+        2842.5,
+        1197.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CML ENGNEERS",
+      "bbox": [
+        2765.5,
+        1211.0,
+        2808.0,
+        1217.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "BROWN & CULLEN, INC.",
+      "bbox": [
+        2765.0,
+        1220.5,
+        2860.5,
+        1233.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "35J0 43 STREET",
+      "bbox": [
+        2765.5,
+        1244.0,
+        2848.5,
+        1252.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "NE L 庄 ， 亂 32 5",
+      "bbox": [
+        2777.0,
+        1255.5,
+        2861.0,
+        1265.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL J52 ． 575 ． 8999",
+      "bbox": [
+        2765.5,
+        1270.0,
+        2841.0,
+        1278.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 弱 2 ． 375 ． 佣 弱",
+      "bbox": [
+        2765.5,
+        1281.5,
+        2842.5,
+        1290.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "0 G 橇 E",
+      "bbox": [
+        2781.0,
+        1303.5,
+        2818.0,
+        1309.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "McCLAIN DESIGN GROUP, INC",
+      "bbox": [
+        2765.0,
+        1313.0,
+        2884.0,
+        1326.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "1843 39 DRIVE",
+      "bbox": [
+        2766.5,
+        1337.0,
+        2842.0,
+        1345.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "GNNESVILLE ， 亂 32605",
+      "bbox": [
+        2765.5,
+        1348.5,
+        2861.0,
+        1358.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL J52372 ． 2808",
+      "bbox": [
+        2765.0,
+        1362.5,
+        2841.5,
+        1370.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 352 ． 372 ． 6622",
+      "bbox": [
+        2765.5,
+        1374.5,
+        2842.5,
+        1383.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "CONSULTANT",
+      "bbox": [
+        2765.0,
+        1396.5,
+        2797.0,
+        1402.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SEEGY-BISCH",
+      "bbox": [
+        2765.0,
+        1406.5,
+        2819.0,
+        1417.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "AUSSERE SULZBACHER STR. 118",
+      "bbox": [
+        2765.0,
+        1430.0,
+        2893.5,
+        1438.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "NURNBERG ， CERMANY",
+      "bbox": [
+        2765.5,
+        1441.5,
+        2848.5,
+        1451.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TEL 0911 ／ 59 90 99",
+      "bbox": [
+        2765.0,
+        1454.5,
+        2851.5,
+        1465.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FAX 0911 / 59 98 05",
+      "bbox": [
+        2765.5,
+        1466.5,
+        2853.0,
+        1478.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "THIS DRAWINC, AS AN INSTRUMENT OF SERVICE, 5 AND",
+      "bbox": [
+        2773.5,
+        1504.5,
+        2971.0,
+        1512.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SHALL REMAIN, PROPERTY OF CROXTON COL 攣 30 T",
+      "bbox": [
+        2774.0,
+        1513.0,
+        2960.0,
+        1521.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ARCHITECTS 、 THIS DRAWINC SHALL NOT BE",
+      "bbox": [
+        2797.0,
+        1522.0,
+        2947.5,
+        1529.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "REPRODUCED, PUBLISHED, USED ON OTHER PROJECTS,",
+      "bbox": [
+        2775.0,
+        1530.5,
+        2969.0,
+        1539.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "USED FOR ADDITIONS, OR USED IN COMPLETION OF THIS",
+      "bbox": [
+        2771.5,
+        1539.5,
+        2973.0,
+        1548.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "PROJECT BY OTHERS EXCEPT BY AGREEMENT IN WRITING.",
+      "bbox": [
+        2770.5,
+        1548.5,
+        2973.5,
+        1556.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "@ 2001 CROXTON COLLABORATIVE ARCHITECTS/",
+      "bbox": [
+        2784.5,
+        1556.0,
+        2955.5,
+        1566.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "COULD EVANS ASSOCIATES.",
+      "bbox": [
+        2825.0,
+        1566.0,
+        2919.0,
+        1573.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "思 ISSUE/REMSION",
+      "bbox": [
+        2764.5,
+        1776.0,
+        2823.0,
+        1783.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "100 ％ CONSTRUCTION",
+      "bbox": [
+        2766.0,
+        1814.5,
+        2968.5,
+        1829.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DOCUMENTS",
+      "bbox": [
+        2765.5,
+        1838.0,
+        2885.5,
+        1852.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "D WE",
+      "bbox": [
+        2764.0,
+        1888.5,
+        2802.5,
+        1894.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE",
+      "bbox": [
+        2764.0,
+        1900.5,
+        2814.5,
+        1915.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SHEET",
+      "bbox": [
+        2764.0,
+        1924.0,
+        2826.5,
+        1938.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DMWING NUMBER",
+      "bbox": [
+        2874.0,
+        1993.5,
+        2919.5,
+        1999.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "11 / 21 ／ 01",
+      "bbox": [
+        2821.0,
+        2012.0,
+        2867.0,
+        2022.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "001",
+      "bbox": [
+        2905.0,
+        2027.5,
+        2947.0,
+        2064.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "D 皿 W/CHECKED 吖",
+      "bbox": [
+        2764.0,
+        2064.0,
+        2827.5,
+        2071.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "DLH",
+      "bbox": [
+        2844.5,
+        2077.5,
+        2868.5,
+        2087.5
+      ],
+      "confidence": null
+    }
+  ],
+  "unlimited_ocr": [
+    {
+      "source": "unlimited_ocr",
+      "text": "M.E. RINKER, Sr. HALL",
+      "bbox": [
+        103.0,
+        118.0,
+        528.0,
+        214.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "text [139, 212, 231, 235]UNIVERSITY OF",
+      "bbox": [
+        104.0,
+        211.0,
+        138.0,
+        255.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "FLORIDA",
+      "bbox": [
+        140.0,
+        236.0,
+        207.0,
+        256.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "100% CONSTRUCTION DOCUMENTS",
+      "bbox": [
+        103.0,
+        298.0,
+        362.0,
+        382.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "image [454, 258, 540, 303]",
+      "bbox": [
+        455.0,
+        211.0,
+        541.0,
+        255.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "image [452, 354, 538, 399]",
+      "bbox": [
+        453.0,
+        306.0,
+        539.0,
+        351.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "image [450, 449, 536, 494]",
+      "bbox": [
+        451.0,
+        402.0,
+        537.0,
+        447.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "image [446, 544, 532, 589]",
+      "bbox": [
+        448.0,
+        497.0,
+        534.0,
+        542.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "image [442, 640, 528, 685]",
+      "bbox": [
+        444.0,
+        592.0,
+        530.0,
+        637.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "title [562, 117, 652, 137]DRAWING LIST",
+      "bbox": [
+        440.0,
+        688.0,
+        526.0,
+        733.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "TITLE",
+      "bbox": [
+        563.0,
+        164.0,
+        580.0,
+        174.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A001 TITLE SHEET",
+      "bbox": [
+        564.0,
+        178.0,
+        617.0,
+        188.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "LANDSCAPE",
+      "bbox": [
+        561.0,
+        201.0,
+        596.0,
+        211.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "AND/CREDITULAR",
+      "bbox": [
+        562.0,
+        261.0,
+        606.0,
+        270.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A101 ARCHITECTURAL STEEL PLAN",
+      "bbox": [
+        561.0,
+        272.0,
+        660.0,
+        281.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A101-1 BRANDISED STE PLANS AND DETAILS",
+      "bbox": [
+        561.0,
+        283.0,
+        678.0,
+        292.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A101-2 STE DETAILS",
+      "bbox": [
+        562.0,
+        293.0,
+        640.0,
+        302.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A102 MECHANICAL A FIRST FLOOR PLANS",
+      "bbox": [
+        562.0,
+        303.0,
+        676.0,
+        312.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A103 SECOND & THIRD FLOOR PLANS",
+      "bbox": [
+        561.0,
+        313.0,
+        661.0,
+        322.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A104 ROOF PLAN",
+      "bbox": [
+        561.0,
+        323.0,
+        636.0,
+        332.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A105 MECHANICAL A FIRST FLOOR PLANS",
+      "bbox": [
+        562.0,
+        333.0,
+        692.0,
+        342.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A106 MECHANICAL A FIRST FLOOR GRIESPLANS",
+      "bbox": [
+        562.0,
+        343.0,
+        691.0,
+        352.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A108 SECOND & THIRD FLOOR GRIESPLANS",
+      "bbox": [
+        561.0,
+        353.0,
+        693.0,
+        362.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A151 MECHANICAL A FIRST FLOOR CLEANING PLANS",
+      "bbox": [
+        561.0,
+        363.0,
+        692.0,
+        372.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A152 SECOND & THIRD FLOOR CIRCLING PLANS",
+      "bbox": [
+        562.0,
+        373.0,
+        691.0,
+        382.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A151 SECOND & THIRD FLOOR CIRCLING PLANS",
+      "bbox": [
+        562.0,
+        383.0,
+        676.0,
+        392.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A151 BUILDING ELEVATIONS",
+      "bbox": [
+        561.0,
+        393.0,
+        640.0,
+        402.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A202 BLINDING ELEVATIONS",
+      "bbox": [
+        561.0,
+        403.0,
+        600.0,
+        412.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A203",
+      "bbox": [
+        562.0,
+        413.0,
+        580.0,
+        421.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A203 BLDING ELEVATING ELEVATIONS",
+      "bbox": [
+        562.0,
+        422.0,
+        660.0,
+        431.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A301 BUILDING ELEVATIONS",
+      "bbox": [
+        561.0,
+        432.0,
+        600.0,
+        441.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A401",
+      "bbox": [
+        561.0,
+        442.0,
+        580.0,
+        451.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "WALL SELECTIONS",
+      "bbox": [
+        562.0,
+        452.0,
+        616.0,
+        461.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "unlimited_ocr",
+      "text": "A401 BUILDING SELECTION",
+      "bbox": [
+        562.0,
+        462.0,
+        624.0,
+        471.0
+      ],
+      "confidence": null
+    }
+  ],
+  "title_candidates": [
+    {
+      "source": "windows_ocr",
+      "text": "M.E. RINKER, Sr. HALL",
+      "bbox": [
+        328.0,
+        260.0,
+        1584.0,
+        384.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE",
+      "bbox": [
+        1702.0,
+        362.0,
+        1737.5,
+        374.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE SHEET",
+      "bbox": [
+        1774.0,
+        386.5,
+        1870.0,
+        398.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "LAN D SCAP E PLAN",
+      "bbox": [
+        1774.0,
+        463.5,
+        1907.5,
+        475.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "IRRIGATION PLAN",
+      "bbox": [
+        1774.0,
+        500.0,
+        1904.0,
+        511.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FOUNDATION / SLAB-ON-GRADE PLAN",
+      "bbox": [
+        2277.5,
+        403.0,
+        2556.5,
+        415.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "2ND FLOOR FRAMING PLAN",
+      "bbox": [
+        2277.5,
+        421.0,
+        2480.0,
+        433.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "3 RD FLOOR FRAMING PLAN",
+      "bbox": [
+        2277.5,
+        439.5,
+        2480.0,
+        451.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF FRAMING PLAN",
+      "bbox": [
+        2277.0,
+        457.5,
+        2436.5,
+        469.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FOUNDATION PARTIAL PLAN",
+      "bbox": [
+        2277.0,
+        494.0,
+        2486.0,
+        506.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101",
+      "bbox": [
+        1702.0,
+        598.5,
+        1735.0,
+        610.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101 ． 2",
+      "bbox": [
+        1702.0,
+        616.5,
+        1749.5,
+        628.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101 ． 3",
+      "bbox": [
+        1702.0,
+        635.0,
+        1749.5,
+        646.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A102",
+      "bbox": [
+        1702.0,
+        653.0,
+        1737.0,
+        664.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ARCHITECTURAL SITE PLAN",
+      "bbox": [
+        1774.0,
+        596.0,
+        1981.0,
+        608.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENLARGED SITE PLAN S AN D DETAILS",
+      "bbox": [
+        1774.0,
+        614.0,
+        2050.0,
+        626.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & FI RST FLOOR PLANS",
+      "bbox": [
+        1774.0,
+        650.5,
+        2043.5,
+        662.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SECOND & THIRD FLOOR PLAN S",
+      "bbox": [
+        1774.0,
+        669.0,
+        2011.5,
+        680.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF PLANS",
+      "bbox": [
+        1774.0,
+        687.0,
+        1870.0,
+        699.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & F 《 RST FLOOR EGRESS PLANS",
+      "bbox": [
+        1774.0,
+        705.0,
+        2110.5,
+        717.0
+      ],
+      "confidence": null
+    }
+  ],
+  "adopted_policy": "PDF native text first, Windows OCR for location, Unlimited-OCR for semantic supplement when bbox-like output is present."
+}

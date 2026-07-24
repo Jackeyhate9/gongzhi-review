@@ -1,0 +1,42 @@
+{
+  "project_id": "demo-industrial-workshop",
+  "name": "工业厂房三专业审图 Demo",
+  "drawings": [
+    {
+      "drawing_id": "A-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "discipline": "architecture",
+      "title": "工业厂房建筑平面图",
+      "sheet_number": null,
+      "file_type": "svg",
+      "file_path": "architecture/architecture_plan.svg",
+      "scale": "1:100",
+      "version": "A",
+      "level": "1F"
+    },
+    {
+      "drawing_id": "S-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "discipline": "structure",
+      "title": "工业厂房结构平面图",
+      "sheet_number": "S-PLAN-001",
+      "file_type": "svg",
+      "file_path": "structure/structure_plan.svg",
+      "scale": "1:100",
+      "version": "A",
+      "level": "1F"
+    },
+    {
+      "drawing_id": "E-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "discipline": "electrical",
+      "title": "工业厂房电气平面图",
+      "sheet_number": "E-PLAN-001",
+      "file_type": "svg",
+      "file_path": "electrical/electrical_plan.svg",
+      "scale": "1:100",
+      "version": "A",
+      "level": "1F"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[project]
+name = "gongzhi-review"
+version = "0.1.0"
+description = "工智审图 industrial drawing review MVP"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.110,<0.136",
+  "starlette>=0.46,<0.53",
+  "uvicorn>=0.27",
+  "pydantic>=2",
+  "jinja2>=3.1",
+  "Pillow>=11",
+  "PyMuPDF>=1.28",
+  "ezdxf>=1.4",
+  "python-multipart>=0.0.20",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.28"]
+ocr = ["paddleocr>=2.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

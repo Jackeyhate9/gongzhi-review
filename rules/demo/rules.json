@@ -1,0 +1,606 @@
+[
+  {
+    "rule_id": "DEMO-QUALITY-SHEET-NUMBER-001",
+    "name": "图号必填检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "drawings.sheet_number"
+    ],
+    "check_type": "quality_required_metadata",
+    "parameters": {
+      "field": "sheet_number",
+      "label": "图号"
+    },
+    "severity": "high",
+    "evidence_requirements": [
+      "drawing_metadata"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [
+      {
+        "case": "missing sheet number"
+      }
+    ],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-QUALITY-TITLE-001",
+    "name": "图名必填检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "drawings.title"
+    ],
+    "check_type": "quality_required_metadata",
+    "parameters": {
+      "field": "title",
+      "label": "图名"
+    },
+    "severity": "medium",
+    "evidence_requirements": [
+      "drawing_metadata"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-QUALITY-DISCIPLINE-001",
+    "name": "专业识别检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "unknown"
+    ],
+    "required_inputs": [
+      "drawings.discipline"
+    ],
+    "check_type": "discipline_known",
+    "parameters": {},
+    "severity": "high",
+    "evidence_requirements": [
+      "drawing_metadata"
+    ],
+    "failure_policy": {
+      "unknown": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-QUALITY-SCALE-001",
+    "name": "比例必填检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "drawings.scale"
+    ],
+    "check_type": "quality_required_metadata",
+    "parameters": {
+      "field": "scale",
+      "label": "比例"
+    },
+    "severity": "medium",
+    "evidence_requirements": [
+      "drawing_metadata"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-QUALITY-VERSION-001",
+    "name": "版本号必填检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "drawings.version"
+    ],
+    "check_type": "quality_required_metadata",
+    "parameters": {
+      "field": "version",
+      "label": "版本号"
+    },
+    "severity": "low",
+    "evidence_requirements": [
+      "drawing_metadata"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-QUALITY-DUPLICATE-SHEET-001",
+    "name": "图纸重复检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "drawings.sheet_number"
+    ],
+    "check_type": "duplicate_sheet",
+    "parameters": {},
+    "severity": "medium",
+    "evidence_requirements": [
+      "drawing_metadata"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-COORD-GRID-001",
+    "name": "建筑结构轴网一致性",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "coordination",
+    "disciplines": [
+      "architecture",
+      "structure"
+    ],
+    "required_inputs": [
+      "architecture.grid",
+      "structure.grid"
+    ],
+    "check_type": "grid_labels_match",
+    "parameters": {},
+    "severity": "high",
+    "evidence_requirements": [
+      "grid_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-COORD-OPENING-001",
+    "name": "建筑结构洞口一致性",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "coordination",
+    "disciplines": [
+      "architecture",
+      "structure"
+    ],
+    "required_inputs": [
+      "architecture.opening",
+      "structure.opening"
+    ],
+    "check_type": "opening_match",
+    "parameters": {
+      "position_tolerance": 40
+    },
+    "severity": "high",
+    "evidence_requirements": [
+      "opening_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-COORD-COLUMN-DOOR-001",
+    "name": "结构柱与建筑门洞冲突",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "coordination",
+    "disciplines": [
+      "architecture",
+      "structure"
+    ],
+    "required_inputs": [
+      "architecture.door",
+      "structure.column"
+    ],
+    "check_type": "column_door_conflict",
+    "parameters": {},
+    "severity": "critical",
+    "evidence_requirements": [
+      "intersection_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-COORD-ELEC-DOOR-001",
+    "name": "电气设备与门开启范围冲突",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "coordination",
+    "disciplines": [
+      "architecture",
+      "electrical"
+    ],
+    "required_inputs": [
+      "architecture.door.swing_bbox",
+      "electrical.equipment"
+    ],
+    "check_type": "equipment_door_swing",
+    "parameters": {},
+    "severity": "high",
+    "evidence_requirements": [
+      "equipment_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-ELEC-EQUIP-ID-001",
+    "name": "电气设备编号唯一性",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "compliance",
+    "disciplines": [
+      "electrical"
+    ],
+    "required_inputs": [
+      "electrical.equipment.label"
+    ],
+    "check_type": "equipment_duplicate_id",
+    "parameters": {},
+    "severity": "medium",
+    "evidence_requirements": [
+      "equipment_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-ELEC-EQUIP-MODEL-001",
+    "name": "电气设备型号必填",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "compliance",
+    "disciplines": [
+      "electrical"
+    ],
+    "required_inputs": [
+      "electrical.equipment.model"
+    ],
+    "check_type": "equipment_required_property",
+    "parameters": {
+      "property": "model",
+      "label": "型号"
+    },
+    "severity": "medium",
+    "evidence_requirements": [
+      "equipment_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-COORD-ELEVATION-001",
+    "name": "跨专业标高一致性",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "coordination",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "objects.elevation"
+    ],
+    "check_type": "elevation_mismatch",
+    "parameters": {
+      "tolerance": 0.05
+    },
+    "severity": "medium",
+    "evidence_requirements": [
+      "object_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-COORD-ELEC-STRUCT-001",
+    "name": "电气对象与结构构件冲突",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "coordination",
+    "disciplines": [
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "structure.column",
+      "electrical.equipment"
+    ],
+    "check_type": "electrical_structural_conflict",
+    "parameters": {},
+    "severity": "high",
+    "evidence_requirements": [
+      "intersection_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-ARCH-DOOR-WIDTH-001",
+    "name": "门洞最小宽度演示检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "compliance",
+    "disciplines": [
+      "architecture"
+    ],
+    "required_inputs": [
+      "architecture.door.width"
+    ],
+    "check_type": "door_min_width",
+    "parameters": {
+      "min_width": 800
+    },
+    "severity": "low",
+    "evidence_requirements": [
+      "door_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-MATERIAL-REQUIRED-001",
+    "name": "材料字段必填",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "compliance",
+    "disciplines": [
+      "architecture",
+      "structure"
+    ],
+    "required_inputs": [
+      "wall.material",
+      "column.material"
+    ],
+    "check_type": "material_required",
+    "parameters": {},
+    "severity": "low",
+    "evidence_requirements": [
+      "object_bbox"
+    ],
+    "failure_policy": {
+      "missing_input": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-LOW-CONFIDENCE-001",
+    "name": "低置信度转人工复核",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "architecture",
+      "structure",
+      "electrical"
+    ],
+    "required_inputs": [
+      "objects.source.confidence"
+    ],
+    "check_type": "low_confidence_manual_review",
+    "parameters": {
+      "threshold": 0.7
+    },
+    "severity": "info",
+    "evidence_requirements": [
+      "object_bbox"
+    ],
+    "failure_policy": {
+      "low_confidence": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-IFC-PROJECT-001",
+    "name": "IFC 项目信息基础检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "unknown"
+    ],
+    "required_inputs": [
+      "ifc.project"
+    ],
+    "check_type": "ifc_basic_quality",
+    "parameters": {
+      "check_label": "IFC 项目名称/Schema 信息需复核",
+      "required": "project name and schema version"
+    },
+    "severity": "info",
+    "evidence_requirements": [
+      "ifc_file"
+    ],
+    "failure_policy": {
+      "missing_ifcopenshell": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-IFC-SPATIAL-001",
+    "name": "IFC 空间层级基础检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "unknown"
+    ],
+    "required_inputs": [
+      "ifc.site",
+      "ifc.building",
+      "ifc.storey"
+    ],
+    "check_type": "ifc_basic_quality",
+    "parameters": {
+      "check_label": "IFC 场地/建筑/楼层层级需复核",
+      "required": "site, building and storey hierarchy"
+    },
+    "severity": "info",
+    "evidence_requirements": [
+      "ifc_file"
+    ],
+    "failure_policy": {
+      "missing_ifcopenshell": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  },
+  {
+    "rule_id": "DEMO-IFC-COMPONENT-001",
+    "name": "IFC 构件数量基础检查",
+    "version": "1.0.0",
+    "enabled": true,
+    "category": "quality",
+    "disciplines": [
+      "unknown"
+    ],
+    "required_inputs": [
+      "ifc.elements"
+    ],
+    "check_type": "ifc_basic_quality",
+    "parameters": {
+      "check_label": "IFC 主要构件数量需复核",
+      "required": "major element counts"
+    },
+    "severity": "info",
+    "evidence_requirements": [
+      "ifc_file"
+    ],
+    "failure_policy": {
+      "missing_ifcopenshell": "manual_review"
+    },
+    "source_type": "demo",
+    "source_reference": "MVP演示规则",
+    "disclaimer": "演示规则，非正式规范条文",
+    "tests": [],
+    "applicable_conditions": {}
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "summary": "图纸标题栏中未标注比例信息，可能导致尺寸判读歧义。",
+  "recommendation": "请人工核对原图或设计说明，补充缺失的比例标注（如1:100）。",
+  "metadata": {
+    "provider": "ollama",
+    "fallback_used": false,
+    "raw_error": null,
+    "model": "qwen3.6-35b-ts:latest",
+    "modality": "text"
+  }
+}

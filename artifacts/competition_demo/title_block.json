@@ -1,0 +1,265 @@
+{
+  "drawings": [
+    {
+      "drawing_id": "U-Rinker_001-d7c560",
+      "project_id": "competition-demo",
+      "discipline": "architecture",
+      "title": "STRUCTURAL TITLE SHEET",
+      "sheet_number": "L-101",
+      "file_type": "pdf",
+      "file_path": "E:/Documents/工程/data/external_test/Rinker_001.pdf",
+      "scale": null,
+      "version": null,
+      "level": "1F",
+      "ai_classification": {
+        "discipline": "architecture",
+        "confidence": 0.95,
+        "reason": "Drawing list contains extensive architectural sheets (A-series) and structural sheets (S-series), but architectural dominates with site plans, floor plans, elevations, sections, and details.",
+        "metadata": {
+          "provider": "ollama",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": "qwen3.6-35b-ts:latest",
+          "modality": "text"
+        }
+      },
+      "title_block": {
+        "title": "STRUCTURAL TITLE SHEET",
+        "sheet_number": "L-101",
+        "scale": null,
+        "version": null,
+        "confidence": 0.85,
+        "reason": "Title and sheet number clearly visible in header area; scale and version not found in text.",
+        "metadata": {
+          "provider": "ollama",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": "qwen3.6-35b-ts:latest",
+          "modality": "text"
+        }
+      }
+    }
+  ],
+  "fused_candidates": [
+    {
+      "source": "windows_ocr",
+      "text": "M.E. RINKER, Sr. HALL",
+      "bbox": [
+        328.0,
+        260.0,
+        1584.0,
+        384.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE",
+      "bbox": [
+        1702.0,
+        362.0,
+        1737.5,
+        374.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "TITLE SHEET",
+      "bbox": [
+        1774.0,
+        386.5,
+        1870.0,
+        398.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "LAN D SCAP E PLAN",
+      "bbox": [
+        1774.0,
+        463.5,
+        1907.5,
+        475.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "IRRIGATION PLAN",
+      "bbox": [
+        1774.0,
+        500.0,
+        1904.0,
+        511.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FOUNDATION / SLAB-ON-GRADE PLAN",
+      "bbox": [
+        2277.5,
+        403.0,
+        2556.5,
+        415.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "2ND FLOOR FRAMING PLAN",
+      "bbox": [
+        2277.5,
+        421.0,
+        2480.0,
+        433.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "3 RD FLOOR FRAMING PLAN",
+      "bbox": [
+        2277.5,
+        439.5,
+        2480.0,
+        451.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF FRAMING PLAN",
+      "bbox": [
+        2277.0,
+        457.5,
+        2436.5,
+        469.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "FOUNDATION PARTIAL PLAN",
+      "bbox": [
+        2277.0,
+        494.0,
+        2486.0,
+        506.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101",
+      "bbox": [
+        1702.0,
+        598.5,
+        1735.0,
+        610.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101 ． 2",
+      "bbox": [
+        1702.0,
+        616.5,
+        1749.5,
+        628.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A101 ． 3",
+      "bbox": [
+        1702.0,
+        635.0,
+        1749.5,
+        646.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "A102",
+      "bbox": [
+        1702.0,
+        653.0,
+        1737.0,
+        664.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ARCHITECTURAL SITE PLAN",
+      "bbox": [
+        1774.0,
+        596.0,
+        1981.0,
+        608.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ENLARGED SITE PLAN S AN D DETAILS",
+      "bbox": [
+        1774.0,
+        614.0,
+        2050.0,
+        626.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & FI RST FLOOR PLANS",
+      "bbox": [
+        1774.0,
+        650.5,
+        2043.5,
+        662.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "SECOND & THIRD FLOOR PLAN S",
+      "bbox": [
+        1774.0,
+        669.0,
+        2011.5,
+        680.5
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "ROOF PLANS",
+      "bbox": [
+        1774.0,
+        687.0,
+        1870.0,
+        699.0
+      ],
+      "confidence": null
+    },
+    {
+      "source": "windows_ocr",
+      "text": "MECHAN ℃ AL & F 《 RST FLOOR EGRESS PLANS",
+      "bbox": [
+        1774.0,
+        705.0,
+        2110.5,
+        717.0
+      ],
+      "confidence": null
+    }
+  ]
+}

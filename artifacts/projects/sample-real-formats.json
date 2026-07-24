@@ -1,0 +1,1931 @@
+{
+  "project_id": "sample-real-formats",
+  "name": "真实 PDF/PNG/DXF 样例项目",
+  "created_at": "2026-07-24T14:33:26.307841Z",
+  "drawings": [
+    {
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "project_id": "sample-real-formats",
+      "discipline": "electrical",
+      "title": "electrical_real_sample",
+      "sheet_number": "E-PLAN-001",
+      "file_type": "pdf",
+      "file_path": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+      "scale": "1:100",
+      "version": null,
+      "level": "1F",
+      "ai_classification": {
+        "discipline": "electrical",
+        "confidence": 0.9,
+        "reason": "基于文件名和已提取文字的确定性 Mock 分类。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "title_block": {
+        "title": "electrical_real_sample",
+        "sheet_number": "E-PLAN-001",
+        "scale": "1:100",
+        "version": null,
+        "confidence": 0.72,
+        "reason": "Mock 标题栏抽取仅使用文件名和文本启发式。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      }
+    },
+    {
+      "drawing_id": "A-architecture_real_sample-3e1e55",
+      "project_id": "sample-real-formats",
+      "discipline": "architecture",
+      "title": "architecture_real_sample",
+      "sheet_number": "A-PLAN-001",
+      "file_type": "png",
+      "file_path": "E:/Documents/工程/data/real_format_sample/architecture_real_sample.png",
+      "scale": "1:100",
+      "version": null,
+      "level": "1F",
+      "ai_classification": {
+        "discipline": "architecture",
+        "confidence": 0.9,
+        "reason": "基于文件名和已提取文字的确定性 Mock 分类。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "title_block": {
+        "title": "architecture_real_sample",
+        "sheet_number": "A-PLAN-001",
+        "scale": "1:100",
+        "version": null,
+        "confidence": 0.72,
+        "reason": "Mock 标题栏抽取仅使用文件名和文本启发式。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      }
+    },
+    {
+      "drawing_id": "S-structure_real_sample-02210d",
+      "project_id": "sample-real-formats",
+      "discipline": "structure",
+      "title": "structure_real_sample",
+      "sheet_number": "S-PLAN-001",
+      "file_type": "dxf",
+      "file_path": "E:/Documents/工程/data/real_format_sample/structure_real_sample.dxf",
+      "scale": "1:100",
+      "version": null,
+      "level": "1F",
+      "ai_classification": {
+        "discipline": "structure",
+        "confidence": 0.9,
+        "reason": "基于文件名和已提取文字的确定性 Mock 分类。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "title_block": {
+        "title": "structure_real_sample",
+        "sheet_number": "S-PLAN-001",
+        "scale": "1:100",
+        "version": null,
+        "confidence": 0.72,
+        "reason": "Mock 标题栏抽取仅使用文件名和文本启发式。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      }
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "E-electrical_real_sample-35fd6d-text-4a567311",
+      "project_id": "sample-real-formats",
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "E-PLAN-001 electrical plan scale 1:100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          72.0,
+          60.17499923706055,
+          263.35595703125,
+          75.28900146484375
+        ]
+      },
+      "bbox": [
+        72.0,
+        60.17499923706055,
+        263.35595703125,
+        75.28900146484375
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "E-PLAN-001 electrical plan scale 1:100",
+        "block_index": 1,
+        "ocr_source": "pdf_native"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+        "page": 1,
+        "layer": null,
+        "parser": "pymupdf_text",
+        "confidence": 0.82
+      }
+    },
+    {
+      "object_id": "E-electrical_real_sample-35fd6d-text-36576f37",
+      "project_id": "sample-real-formats",
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "Distribution room equipment schedule",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          72.0,
+          92.17500305175781,
+          256.62396240234375,
+          107.28900146484375
+        ]
+      },
+      "bbox": [
+        72.0,
+        92.17500305175781,
+        256.62396240234375,
+        107.28900146484375
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "Distribution room equipment schedule",
+        "block_index": 2,
+        "ocr_source": "pdf_native"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+        "page": 1,
+        "layer": null,
+        "parser": "pymupdf_text",
+        "confidence": 0.82
+      }
+    },
+    {
+      "object_id": "E-electrical_real_sample-35fd6d-text-991b4779",
+      "project_id": "sample-real-formats",
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "DB-1 model PXTR; M-1 motor",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          72.0,
+          124.17500305175781,
+          218.69595336914062,
+          139.28900146484375
+        ]
+      },
+      "bbox": [
+        72.0,
+        124.17500305175781,
+        218.69595336914062,
+        139.28900146484375
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "DB-1 model PXTR; M-1 motor",
+        "block_index": 3,
+        "ocr_source": "pdf_native"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+        "page": 1,
+        "layer": null,
+        "parser": "pymupdf_text",
+        "confidence": 0.82
+      }
+    },
+    {
+      "object_id": "E-electrical_real_sample-35fd6d-text-4ecc8116",
+      "project_id": "sample-real-formats",
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "E-PLAN-OOI electrical plan scale 1 ： 100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          73.0,
+          64.0,
+          263.0,
+          74.5
+        ]
+      },
+      "bbox": [
+        73.0,
+        64.0,
+        263.0,
+        74.5
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "E-PLAN-OOI electrical plan scale 1 ： 100",
+        "ocr_source": "windows_ocr",
+        "raw_ocr": {
+          "words": [
+            {
+              "text": "E-PLAN-OOI",
+              "bbox": [
+                146,
+                128,
+                263,
+                145
+              ]
+            },
+            {
+              "text": "electrical",
+              "bbox": [
+                274,
+                128,
+                359,
+                145
+              ]
+            },
+            {
+              "text": "plan",
+              "bbox": [
+                367,
+                128,
+                407,
+                149
+              ]
+            },
+            {
+              "text": "scale",
+              "bbox": [
+                415,
+                128,
+                465,
+                145
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                474,
+                128,
+                480,
+                144
+              ]
+            },
+            {
+              "text": "：",
+              "bbox": [
+                486,
+                132,
+                489,
+                144
+              ]
+            },
+            {
+              "text": "100",
+              "bbox": [
+                492,
+                128,
+                526,
+                145
+              ]
+            }
+          ],
+          "language": "zh-Hans-CN",
+          "rendered_image": "artifacts\\ocr_rendered\\electrical_real_sample-page-1.png",
+          "render_scale": 2.0
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+        "page": 1,
+        "layer": null,
+        "parser": "windows_ocr",
+        "confidence": 0.5
+      }
+    },
+    {
+      "object_id": "E-electrical_real_sample-35fd6d-text-489b4742",
+      "project_id": "sample-real-formats",
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "Distribution room equipment schedule",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          73.0,
+          96.0,
+          256.5,
+          106.5
+        ]
+      },
+      "bbox": [
+        73.0,
+        96.0,
+        256.5,
+        106.5
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "Distribution room equipment schedule",
+        "ocr_source": "windows_ocr",
+        "raw_ocr": {
+          "words": [
+            {
+              "text": "Distribution",
+              "bbox": [
+                146,
+                192,
+                253,
+                209
+              ]
+            },
+            {
+              "text": "room",
+              "bbox": [
+                261,
+                196,
+                309,
+                209
+              ]
+            },
+            {
+              "text": "equipment",
+              "bbox": [
+                317,
+                192,
+                419,
+                213
+              ]
+            },
+            {
+              "text": "schedule",
+              "bbox": [
+                426,
+                192,
+                513,
+                209
+              ]
+            }
+          ],
+          "language": "zh-Hans-CN",
+          "rendered_image": "artifacts\\ocr_rendered\\electrical_real_sample-page-1.png",
+          "render_scale": 2.0
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+        "page": 1,
+        "layer": null,
+        "parser": "windows_ocr",
+        "confidence": 0.5
+      }
+    },
+    {
+      "object_id": "E-electrical_real_sample-35fd6d-text-e97c3bc8",
+      "project_id": "sample-real-formats",
+      "drawing_id": "E-electrical_real_sample-35fd6d",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "DB-I model PXTR M-I motor",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          73.0,
+          128.0,
+          218.5,
+          136.5
+        ]
+      },
+      "bbox": [
+        73.0,
+        128.0,
+        218.5,
+        136.5
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "DB-I model PXTR M-I motor",
+        "ocr_source": "windows_ocr",
+        "raw_ocr": {
+          "words": [
+            {
+              "text": "DB-I",
+              "bbox": [
+                146,
+                256,
+                190,
+                272
+              ]
+            },
+            {
+              "text": "model",
+              "bbox": [
+                201,
+                256,
+                259,
+                273
+              ]
+            },
+            {
+              "text": "PXTR",
+              "bbox": [
+                268,
+                256,
+                324,
+                272
+              ]
+            },
+            {
+              "text": "M-I",
+              "bbox": [
+                339,
+                256,
+                371,
+                272
+              ]
+            },
+            {
+              "text": "motor",
+              "bbox": [
+                382,
+                257,
+                437,
+                273
+              ]
+            }
+          ],
+          "language": "zh-Hans-CN",
+          "rendered_image": "artifacts\\ocr_rendered\\electrical_real_sample-page-1.png",
+          "render_scale": 2.0
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/electrical_real_sample.pdf",
+        "page": 1,
+        "layer": null,
+        "parser": "windows_ocr",
+        "confidence": 0.5
+      }
+    },
+    {
+      "object_id": "A-architecture_real_sample-3e1e55-text-cc1bfd76",
+      "project_id": "sample-real-formats",
+      "drawing_id": "A-architecture_real_sample-3e1e55",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "图像页面 640x360",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          0,
+          0,
+          640.0,
+          360.0
+        ]
+      },
+      "bbox": [
+        0.0,
+        0.0,
+        640.0,
+        360.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "width": 640,
+        "height": 360,
+        "mode": "RGB",
+        "requires_ocr": true,
+        "ocr_source": "manual"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/architecture_real_sample.png",
+        "page": 1,
+        "layer": null,
+        "parser": "pillow_image_metadata",
+        "confidence": 0.65
+      }
+    },
+    {
+      "object_id": "A-architecture_real_sample-3e1e55-text-60349ba3",
+      "project_id": "sample-real-formats",
+      "drawing_id": "A-architecture_real_sample-3e1e55",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "A-PLAN-001 architecture plan",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          45.0,
+          20.0,
+          260.0,
+          42.0
+        ]
+      },
+      "bbox": [
+        45.0,
+        20.0,
+        260.0,
+        42.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "A-PLAN-001 architecture plan",
+        "ocr_source": "sidecar",
+        "raw_ocr": {
+          "sidecar": "E:\\Documents\\工程\\data\\real_format_sample\\architecture_real_sample.ocr.json"
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/architecture_real_sample.png",
+        "page": 1,
+        "layer": null,
+        "parser": "sidecar_ocr",
+        "confidence": 0.92
+      }
+    },
+    {
+      "object_id": "A-architecture_real_sample-3e1e55-text-064346ff",
+      "project_id": "sample-real-formats",
+      "drawing_id": "A-architecture_real_sample-3e1e55",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "scale 1:100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          420.0,
+          310.0,
+          525.0,
+          334.0
+        ]
+      },
+      "bbox": [
+        420.0,
+        310.0,
+        525.0,
+        334.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "scale 1:100",
+        "ocr_source": "sidecar",
+        "raw_ocr": {
+          "sidecar": "E:\\Documents\\工程\\data\\real_format_sample\\architecture_real_sample.ocr.json"
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/architecture_real_sample.png",
+        "page": 1,
+        "layer": null,
+        "parser": "sidecar_ocr",
+        "confidence": 0.88
+      }
+    },
+    {
+      "object_id": "A-architecture_real_sample-3e1e55-text-dbd94c8b",
+      "project_id": "sample-real-formats",
+      "drawing_id": "A-architecture_real_sample-3e1e55",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "PL 庶 N ． 001 architecture plan",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          58.0,
+          26.0,
+          186.0,
+          36.0
+        ]
+      },
+      "bbox": [
+        58.0,
+        26.0,
+        186.0,
+        36.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "PL 庶 N ． 001 architecture plan",
+        "ocr_source": "windows_ocr",
+        "raw_ocr": {
+          "words": [
+            {
+              "text": "PL",
+              "bbox": [
+                58,
+                26,
+                68,
+                34
+              ]
+            },
+            {
+              "text": "庶",
+              "bbox": [
+                69,
+                26,
+                75,
+                34
+              ]
+            },
+            {
+              "text": "N",
+              "bbox": [
+                76,
+                26,
+                82,
+                34
+              ]
+            },
+            {
+              "text": "．",
+              "bbox": [
+                83,
+                30,
+                85,
+                31
+              ]
+            },
+            {
+              "text": "001",
+              "bbox": [
+                86,
+                26,
+                102,
+                34
+              ]
+            },
+            {
+              "text": "architecture",
+              "bbox": [
+                106,
+                26,
+                163,
+                34
+              ]
+            },
+            {
+              "text": "plan",
+              "bbox": [
+                167,
+                26,
+                186,
+                36
+              ]
+            }
+          ],
+          "language": "zh-Hans-CN"
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/architecture_real_sample.png",
+        "page": 1,
+        "layer": null,
+        "parser": "windows_ocr",
+        "confidence": 0.5
+      }
+    },
+    {
+      "object_id": "A-architecture_real_sample-3e1e55-text-5ccdc090",
+      "project_id": "sample-real-formats",
+      "drawing_id": "A-architecture_real_sample-3e1e55",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "& 1 ： 100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          420.0,
+          314.0,
+          470.0,
+          322.0
+        ]
+      },
+      "bbox": [
+        420.0,
+        314.0,
+        470.0,
+        322.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "text": "& 1 ： 100",
+        "ocr_source": "windows_ocr",
+        "raw_ocr": {
+          "words": [
+            {
+              "text": "&",
+              "bbox": [
+                420,
+                316,
+                425,
+                322
+              ]
+            },
+            {
+              "text": "1",
+              "bbox": [
+                446,
+                314,
+                449,
+                322
+              ]
+            },
+            {
+              "text": "：",
+              "bbox": [
+                451,
+                316,
+                452,
+                322
+              ]
+            },
+            {
+              "text": "100",
+              "bbox": [
+                454,
+                314,
+                470,
+                322
+              ]
+            }
+          ],
+          "language": "zh-Hans-CN"
+        }
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/architecture_real_sample.png",
+        "page": 1,
+        "layer": null,
+        "parser": "windows_ocr",
+        "confidence": 0.5
+      }
+    },
+    {
+      "object_id": "S-structure_real_sample-02210d-grid-9288891c",
+      "project_id": "sample-real-formats",
+      "drawing_id": "S-structure_real_sample-02210d",
+      "discipline": "structure",
+      "object_type": "grid",
+      "label": "LINE-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          0.0,
+          0.0,
+          1000.0,
+          0.0
+        ]
+      },
+      "bbox": [
+        0.0,
+        0.0,
+        1000.0,
+        0.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "entity_type": "LINE"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/structure_real_sample.dxf",
+        "page": 1,
+        "layer": "GRID",
+        "parser": "ezdxf_modelspace",
+        "confidence": 0.78
+      }
+    },
+    {
+      "object_id": "S-structure_real_sample-02210d-grid-2d6fd23a",
+      "project_id": "sample-real-formats",
+      "drawing_id": "S-structure_real_sample-02210d",
+      "discipline": "structure",
+      "object_type": "grid",
+      "label": "LINE-2",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          0.0,
+          400.0,
+          1000.0,
+          400.0
+        ]
+      },
+      "bbox": [
+        0.0,
+        400.0,
+        1000.0,
+        400.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "entity_type": "LINE"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/structure_real_sample.dxf",
+        "page": 1,
+        "layer": "GRID",
+        "parser": "ezdxf_modelspace",
+        "confidence": 0.78
+      }
+    },
+    {
+      "object_id": "S-structure_real_sample-02210d-column-389809ee",
+      "project_id": "sample-real-formats",
+      "drawing_id": "S-structure_real_sample-02210d",
+      "discipline": "structure",
+      "object_type": "column",
+      "label": "CIRCLE-3",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          225.0,
+          85.0,
+          295.0,
+          155.0
+        ]
+      },
+      "bbox": [
+        225.0,
+        85.0,
+        295.0,
+        155.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "entity_type": "CIRCLE"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/structure_real_sample.dxf",
+        "page": 1,
+        "layer": "COLUMN",
+        "parser": "ezdxf_modelspace",
+        "confidence": 0.78
+      }
+    },
+    {
+      "object_id": "S-structure_real_sample-02210d-text-9ddcdc2e",
+      "project_id": "sample-real-formats",
+      "drawing_id": "S-structure_real_sample-02210d",
+      "discipline": "structure",
+      "object_type": "text",
+      "label": "S-PLAN-001 structure plan",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          10.0,
+          10.0,
+          1510.0,
+          190.0
+        ]
+      },
+      "bbox": [
+        10.0,
+        10.0,
+        1510.0,
+        190.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "entity_type": "TEXT",
+        "text": "S-PLAN-001 structure plan",
+        "ocr_source": "dxf_text"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/structure_real_sample.dxf",
+        "page": 1,
+        "layer": "TEXT",
+        "parser": "ezdxf_modelspace",
+        "confidence": 0.78
+      }
+    },
+    {
+      "object_id": "S-structure_real_sample-02210d-text-82a7e037",
+      "project_id": "sample-real-formats",
+      "drawing_id": "S-structure_real_sample-02210d",
+      "discipline": "structure",
+      "object_type": "text",
+      "label": "scale 1:100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          10.0,
+          55.0,
+          670.0,
+          235.0
+        ]
+      },
+      "bbox": [
+        10.0,
+        55.0,
+        670.0,
+        235.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "entity_type": "TEXT",
+        "text": "scale 1:100",
+        "ocr_source": "dxf_text"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/real_format_sample/structure_real_sample.dxf",
+        "page": 1,
+        "layer": "TEXT",
+        "parser": "ezdxf_modelspace",
+        "confidence": 0.78
+      }
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "ISS-DEMO-QUALITY-VERSION-001-71210",
+      "rule_id": "DEMO-QUALITY-VERSION-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "low",
+      "title": "electrical_real_sample版本号缺失",
+      "description": "图纸元数据字段 `version` 未填写。",
+      "drawing_refs": [
+        "E-electrical_real_sample-35fd6d"
+      ],
+      "object_refs": [],
+      "location": {
+        "grid": null,
+        "level": null,
+        "bbox": [
+          700.0,
+          490.0,
+          840.0,
+          525.0
+        ]
+      },
+      "detected_values": {
+        "version": null
+      },
+      "required_values": {
+        "version": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-QUALITY-VERSION-001-0",
+          "drawing_id": "E-electrical_real_sample-35fd6d",
+          "object_ids": [],
+          "bbox": [
+            700.0,
+            490.0,
+            840.0,
+            525.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-QUALITY-VERSION-001-71210-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-QUALITY-VERSION-001-71210-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[700.0, 490.0, 840.0, 525.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "electrical_real_sample版本号缺失，风险等级为 low，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-QUALITY-VERSION-001-54631",
+      "rule_id": "DEMO-QUALITY-VERSION-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "low",
+      "title": "architecture_real_sample版本号缺失",
+      "description": "图纸元数据字段 `version` 未填写。",
+      "drawing_refs": [
+        "A-architecture_real_sample-3e1e55"
+      ],
+      "object_refs": [],
+      "location": {
+        "grid": null,
+        "level": null,
+        "bbox": [
+          700.0,
+          490.0,
+          840.0,
+          525.0
+        ]
+      },
+      "detected_values": {
+        "version": null
+      },
+      "required_values": {
+        "version": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-QUALITY-VERSION-001-0",
+          "drawing_id": "A-architecture_real_sample-3e1e55",
+          "object_ids": [],
+          "bbox": [
+            700.0,
+            490.0,
+            840.0,
+            525.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-QUALITY-VERSION-001-54631-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-QUALITY-VERSION-001-54631-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[700.0, 490.0, 840.0, 525.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "architecture_real_sample版本号缺失，风险等级为 low，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-QUALITY-VERSION-001-66055",
+      "rule_id": "DEMO-QUALITY-VERSION-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "low",
+      "title": "structure_real_sample版本号缺失",
+      "description": "图纸元数据字段 `version` 未填写。",
+      "drawing_refs": [
+        "S-structure_real_sample-02210d"
+      ],
+      "object_refs": [],
+      "location": {
+        "grid": null,
+        "level": null,
+        "bbox": [
+          700.0,
+          490.0,
+          840.0,
+          525.0
+        ]
+      },
+      "detected_values": {
+        "version": null
+      },
+      "required_values": {
+        "version": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-QUALITY-VERSION-001-0",
+          "drawing_id": "S-structure_real_sample-02210d",
+          "object_ids": [],
+          "bbox": [
+            700.0,
+            490.0,
+            840.0,
+            525.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-QUALITY-VERSION-001-66055-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-QUALITY-VERSION-001-66055-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[700.0, 490.0, 840.0, 525.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "structure_real_sample版本号缺失，风险等级为 low，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-GRID-001-35989",
+      "rule_id": "DEMO-COORD-GRID-001",
+      "category": "coordination",
+      "disciplines": [
+        "architecture",
+        "structure"
+      ],
+      "severity": "high",
+      "title": "建筑与结构轴网编号不一致",
+      "description": "结构轴网编号未能与建筑轴网集合一致。",
+      "drawing_refs": [
+        "S-structure_real_sample-02210d"
+      ],
+      "object_refs": [
+        "S-structure_real_sample-02210d-grid-9288891c"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          0.0,
+          0.0,
+          1000.0,
+          0.0
+        ]
+      },
+      "detected_values": {
+        "architecture": [],
+        "structure": [
+          "LINE-1",
+          "LINE-2"
+        ]
+      },
+      "required_values": {
+        "labels_match": true
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-GRID-001-1",
+          "drawing_id": "S-structure_real_sample-02210d",
+          "object_ids": [
+            "S-structure_real_sample-02210d-grid-9288891c"
+          ],
+          "bbox": [
+            0.0,
+            0.0,
+            1000.0,
+            0.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-COORD-GRID-001-35989-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-COORD-GRID-001-35989-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[0.0, 0.0, 1000.0, 0.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "建筑与结构轴网编号不一致，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-MATERIAL-REQUIRED-001-82300",
+      "rule_id": "DEMO-MATERIAL-REQUIRED-001",
+      "category": "compliance",
+      "disciplines": [
+        "architecture",
+        "structure"
+      ],
+      "severity": "low",
+      "title": "材料字段缺失",
+      "description": "column CIRCLE-3 缺少材料字段。",
+      "drawing_refs": [
+        "S-structure_real_sample-02210d"
+      ],
+      "object_refs": [
+        "S-structure_real_sample-02210d-column-389809ee"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          225.0,
+          85.0,
+          295.0,
+          155.0
+        ]
+      },
+      "detected_values": {
+        "material": null
+      },
+      "required_values": {
+        "material": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-MATERIAL-REQUIRED-001-1",
+          "drawing_id": "S-structure_real_sample-02210d",
+          "object_ids": [
+            "S-structure_real_sample-02210d-column-389809ee"
+          ],
+          "bbox": [
+            225.0,
+            85.0,
+            295.0,
+            155.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-MATERIAL-REQUIRED-001-82300-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-MATERIAL-REQUIRED-001-82300-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[225.0, 85.0, 295.0, 155.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "材料字段缺失，风险等级为 low，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-3702",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "E-PLAN-OOI electrical plan scale 1 ： 100 解析置信度不足。",
+      "drawing_refs": [
+        "E-electrical_real_sample-35fd6d"
+      ],
+      "object_refs": [
+        "E-electrical_real_sample-35fd6d-text-4ecc8116"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          73.0,
+          64.0,
+          263.0,
+          74.5
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "E-electrical_real_sample-35fd6d",
+          "object_ids": [
+            "E-electrical_real_sample-35fd6d-text-4ecc8116"
+          ],
+          "bbox": [
+            73.0,
+            64.0,
+            263.0,
+            74.5
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-3702-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-3702-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[73.0, 64.0, 263.0, 74.5]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-88289",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "Distribution room equipment schedule 解析置信度不足。",
+      "drawing_refs": [
+        "E-electrical_real_sample-35fd6d"
+      ],
+      "object_refs": [
+        "E-electrical_real_sample-35fd6d-text-489b4742"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          73.0,
+          96.0,
+          256.5,
+          106.5
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "E-electrical_real_sample-35fd6d",
+          "object_ids": [
+            "E-electrical_real_sample-35fd6d-text-489b4742"
+          ],
+          "bbox": [
+            73.0,
+            96.0,
+            256.5,
+            106.5
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-88289-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-88289-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[73.0, 96.0, 256.5, 106.5]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-92827",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "DB-I model PXTR M-I motor 解析置信度不足。",
+      "drawing_refs": [
+        "E-electrical_real_sample-35fd6d"
+      ],
+      "object_refs": [
+        "E-electrical_real_sample-35fd6d-text-e97c3bc8"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          73.0,
+          128.0,
+          218.5,
+          136.5
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "E-electrical_real_sample-35fd6d",
+          "object_ids": [
+            "E-electrical_real_sample-35fd6d-text-e97c3bc8"
+          ],
+          "bbox": [
+            73.0,
+            128.0,
+            218.5,
+            136.5
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-92827-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-92827-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[73.0, 128.0, 218.5, 136.5]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-51452",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "图像页面 640x360 解析置信度不足。",
+      "drawing_refs": [
+        "A-architecture_real_sample-3e1e55"
+      ],
+      "object_refs": [
+        "A-architecture_real_sample-3e1e55-text-cc1bfd76"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          0.0,
+          0.0,
+          640.0,
+          360.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.65
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "A-architecture_real_sample-3e1e55",
+          "object_ids": [
+            "A-architecture_real_sample-3e1e55-text-cc1bfd76"
+          ],
+          "bbox": [
+            0.0,
+            0.0,
+            640.0,
+            360.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-51452-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-51452-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[0.0, 0.0, 640.0, 360.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.65,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-49868",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "PL 庶 N ． 001 architecture plan 解析置信度不足。",
+      "drawing_refs": [
+        "A-architecture_real_sample-3e1e55"
+      ],
+      "object_refs": [
+        "A-architecture_real_sample-3e1e55-text-dbd94c8b"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          58.0,
+          26.0,
+          186.0,
+          36.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "A-architecture_real_sample-3e1e55",
+          "object_ids": [
+            "A-architecture_real_sample-3e1e55-text-dbd94c8b"
+          ],
+          "bbox": [
+            58.0,
+            26.0,
+            186.0,
+            36.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-49868-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-49868-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[58.0, 26.0, 186.0, 36.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-78355",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "& 1 ： 100 解析置信度不足。",
+      "drawing_refs": [
+        "A-architecture_real_sample-3e1e55"
+      ],
+      "object_refs": [
+        "A-architecture_real_sample-3e1e55-text-5ccdc090"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          420.0,
+          314.0,
+          470.0,
+          322.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "A-architecture_real_sample-3e1e55",
+          "object_ids": [
+            "A-architecture_real_sample-3e1e55-text-5ccdc090"
+          ],
+          "bbox": [
+            420.0,
+            314.0,
+            470.0,
+            322.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-78355-1.svg",
+          "region_file": "artifacts/evidence_slices/sample-real-formats/ISS-DEMO-LOW-CONFIDENCE-001-78355-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[420.0, 314.0, 470.0, 322.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.308842Z"
+    }
+  ],
+  "report_path": "E:/Documents/工程/artifacts/sample-real-formats_report.html"
+}

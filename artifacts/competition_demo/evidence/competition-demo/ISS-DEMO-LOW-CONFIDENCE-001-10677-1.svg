@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+<rect width="2657.0" height="960.0" fill="#f8fafc"/><text x="36" y="44" font-size="22" font-family="Arial" fill="#172033">低置信度对象需人工复核</text><rect x="2276.5" y="866.0" width="300.5" height="14.0" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<rect x="2276.5" y="866.0" width="300.5" height="14.0" fill="rgba(220,38,38,0.12)" stroke="#dc2626" stroke-width="4"/>
+<path d="M 2276.5 866.0 h 42 M 2276.5 866.0 v 42 M 2577.0 880.0 h -42 M 2577.0 880.0 v -42" fill="none" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="610" y="832.0" width="282" height="22" rx="3" fill="#7f1d1d" opacity="0.94"/>
+<text x="618" y="847.0" font-size="12" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="700" fill="#fff">DEMO-LOW-CONFIDENCE-001 | 低置信度对象需人工复核</text>
+</svg>

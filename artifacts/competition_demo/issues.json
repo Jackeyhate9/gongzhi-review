@@ -1,0 +1,1018 @@
+{
+  "issues": [
+    {
+      "issue_id": "ISS-DEMO-QUALITY-SCALE-001-44685",
+      "rule_id": "DEMO-QUALITY-SCALE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "medium",
+      "title": "STRUCTURAL TITLE SHEET比例缺失",
+      "description": "图纸元数据字段 `scale` 未填写。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [],
+      "location": {
+        "grid": null,
+        "level": null,
+        "bbox": [
+          700.0,
+          490.0,
+          840.0,
+          525.0
+        ]
+      },
+      "detected_values": {
+        "scale": null
+      },
+      "required_values": {
+        "scale": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-QUALITY-SCALE-001-0",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [],
+          "bbox": [
+            700.0,
+            490.0,
+            840.0,
+            525.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-QUALITY-SCALE-001-44685-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-QUALITY-SCALE-001-44685-1.png",
+          "ai_verification": {
+            "verdict": "supports_issue",
+            "confidence": 0.68,
+            "observations": [
+              "0.7",
+              "0.81",
+              "0.78",
+              "0.87"
+            ],
+            "recommendation": "manual review recommendation",
+            "metadata": {
+              "provider": "ollama",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": "moondream",
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "图纸标题栏中未标注比例信息，可能导致尺寸判读歧义。",
+        "recommendation": "请人工核对原图或设计说明，补充缺失的比例标注（如1:100）。",
+        "metadata": {
+          "provider": "ollama",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": "qwen3.6-35b-ts:latest",
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.308195Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-QUALITY-VERSION-001-84997",
+      "rule_id": "DEMO-QUALITY-VERSION-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "low",
+      "title": "STRUCTURAL TITLE SHEET版本号缺失",
+      "description": "图纸元数据字段 `version` 未填写。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [],
+      "location": {
+        "grid": null,
+        "level": null,
+        "bbox": [
+          700.0,
+          490.0,
+          840.0,
+          525.0
+        ]
+      },
+      "detected_values": {
+        "version": null
+      },
+      "required_values": {
+        "version": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-QUALITY-VERSION-001-0",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [],
+          "bbox": [
+            700.0,
+            490.0,
+            840.0,
+            525.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-QUALITY-VERSION-001-84997-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-QUALITY-VERSION-001-84997-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[700.0, 490.0, 840.0, 525.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "STRUCTURAL TITLE SHEET版本号缺失，风险等级为 low，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.309195Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-10031",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "DLH 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-32dfc70a"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2844.5,
+          2077.5,
+          2868.5,
+          2087.5
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-32dfc70a"
+          ],
+          "bbox": [
+            2844.5,
+            2077.5,
+            2868.5,
+            2087.5
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10031-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10031-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2844.5, 2077.5, 2868.5, 2087.5]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.311196Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-10106",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "MECHAN ℃ AL & F 《 RST FLOOR EGRESS PLANS 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-5f20808b"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          1774.0,
+          705.0,
+          2110.5,
+          717.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-5f20808b"
+          ],
+          "bbox": [
+            1774.0,
+            705.0,
+            2110.5,
+            717.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10106-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10106-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[1774.0, 705.0, 2110.5, 717.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.309195Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-10677",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "PLUMBING SYMBOLS, NOTES, & DETAILS 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-de4244a4"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2276.5,
+          866.0,
+          2577.0,
+          880.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-de4244a4"
+          ],
+          "bbox": [
+            2276.5,
+            866.0,
+            2577.0,
+            880.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10677-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10677-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2276.5, 866.0, 2577.0, 880.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.310194Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-10753",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "ELECTR ℃ AL SECOND & THIRD FLOOR 凵 GHTING 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-84a44f28"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2276.0,
+          1211.5,
+          2632.5,
+          1223.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-84a44f28"
+          ],
+          "bbox": [
+            2276.0,
+            1211.5,
+            2632.5,
+            1223.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10753-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10753-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2276.0, 1211.5, 2632.5, 1223.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.310194Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-11091",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "1843 39 DRIVE 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-2b636a2f"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2766.5,
+          1337.0,
+          2842.0,
+          1345.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-2b636a2f"
+          ],
+          "bbox": [
+            2766.5,
+            1337.0,
+            2842.0,
+            1345.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11091-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11091-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2766.5, 1337.0, 2842.0, 1345.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.311196Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-11096",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "TAMPA, 亂 弱 607 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-2cfd287d"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2766.0,
+          974.0,
+          2839.5,
+          983.5
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-2cfd287d"
+          ],
+          "bbox": [
+            2766.0,
+            974.0,
+            2839.5,
+            983.5
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11096-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11096-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2766.0, 974.0, 2839.5, 983.5]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.310194Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-11757",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "A001 TITLE SHEET 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-eccf2771"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          564.0,
+          178.0,
+          617.0,
+          188.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-eccf2771"
+          ],
+          "bbox": [
+            564.0,
+            178.0,
+            617.0,
+            188.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11757-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11757-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[564.0, 178.0, 617.0, 188.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.311196Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-11877",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "0 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-a24cefed"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2925.5,
+          105.5,
+          2935.0,
+          115.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-a24cefed"
+          ],
+          "bbox": [
+            2925.5,
+            105.5,
+            2935.0,
+            115.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11877-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11877-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2925.5, 105.5, 2935.0, 115.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.310194Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-1229",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "SIGN DETAILS & SCHEDULE 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-9c218200"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          1773.0,
+          1306.0,
+          1976.5,
+          1318.0
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-9c218200"
+          ],
+          "bbox": [
+            1773.0,
+            1306.0,
+            1976.5,
+            1318.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-1229-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-1229-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[1773.0, 1306.0, 1976.5, 1318.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.310194Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-LOW-CONFIDENCE-001-12558",
+      "rule_id": "DEMO-LOW-CONFIDENCE-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "info",
+      "title": "低置信度对象需人工复核",
+      "description": "SO ． 0 解析置信度不足。",
+      "drawing_refs": [
+        "U-Rinker_001-d7c560"
+      ],
+      "object_refs": [
+        "U-Rinker_001-d7c560-text-1f85200a"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          2205.5,
+          384.5,
+          2235.5,
+          396.5
+        ]
+      },
+      "detected_values": {
+        "confidence": 0.5
+      },
+      "required_values": {
+        "min_confidence": 0.7
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-LOW-CONFIDENCE-001-1",
+          "drawing_id": "U-Rinker_001-d7c560",
+          "object_ids": [
+            "U-Rinker_001-d7c560-text-1f85200a"
+          ],
+          "bbox": [
+            2205.5,
+            384.5,
+            2235.5,
+            396.5
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-12558-1.svg",
+          "region_file": "artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-12558-1.png",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[2205.5, 384.5, 2235.5, 396.5]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.5,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-05T07:10:28.309195Z"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 1096.0 97">
+<rect width="1080.0" height="620" fill="#f8fafc"/><text x="36" y="44" font-size="22" font-family="Arial" fill="#172033">建筑与结构轴网编号不一致</text><rect x="0.0" y="0.0" width="1000.0" height="1" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+<rect x="0.0" y="0.0" width="1000.0" height="1" fill="rgba(220,38,38,0.16)" stroke="#dc2626" stroke-width="4"/>
+<text x="10" y="24" font-size="14" font-family="Arial, Microsoft YaHei, sans-serif" font-weight="700" fill="#7f1d1d">DEMO-COORD-GRID-001 | region slice</text>
+</svg>

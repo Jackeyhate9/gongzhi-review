@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>工智审图比赛演示 OCR 对比</title>
+  <style>
+    body { font-family: Microsoft YaHei, Segoe UI, Arial, sans-serif; margin: 32px; color: #111820; background: #f4f6f8; }
+    h1 { margin: 0 0 8px; }
+    section { margin-top: 24px; background: white; border: 1px solid #c3ccd6; padding: 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border-bottom: 1px solid #d8dee6; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #17202a; color: white; }
+    code { background: #eef3f7; padding: 2px 4px; }
+  </style>
+</head>
+<body>
+  <h1>工智审图比赛演示 OCR 对比</h1>
+  <p>最终采用策略：PDF native text first, Windows OCR for location, Unlimited-OCR for semantic supplement when bbox-like output is present.</p>
+  <section>
+    <h2>字段一致性与冲突</h2>
+    <p>PDF native text、Windows OCR、Unlimited-OCR 共同作为标题栏候选来源。坐标定位优先采用 PDF/Windows OCR；Unlimited-OCR 作为语义补充，只有可解析坐标时参与定位展示。</p>
+    <table><thead><tr><th>来源</th><th>文本</th><th>坐标</th><th>最终用途</th></tr></thead><tbody><tr><td>windows_ocr</td><td>M.E. RINKER, Sr. HALL</td><td>[328.0, 260.0, 1584.0, 384.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>TITLE</td><td>[1702.0, 362.0, 1737.5, 374.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>TITLE SHEET</td><td>[1774.0, 386.5, 1870.0, 398.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>LAN D SCAP E PLAN</td><td>[1774.0, 463.5, 1907.5, 475.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>IRRIGATION PLAN</td><td>[1774.0, 500.0, 1904.0, 511.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>FOUNDATION / SLAB-ON-GRADE PLAN</td><td>[2277.5, 403.0, 2556.5, 415.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>2ND FLOOR FRAMING PLAN</td><td>[2277.5, 421.0, 2480.0, 433.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>3 RD FLOOR FRAMING PLAN</td><td>[2277.5, 439.5, 2480.0, 451.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>ROOF FRAMING PLAN</td><td>[2277.0, 457.5, 2436.5, 469.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>FOUNDATION PARTIAL PLAN</td><td>[2277.0, 494.0, 2486.0, 506.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>A101</td><td>[1702.0, 598.5, 1735.0, 610.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>A101 ． 2</td><td>[1702.0, 616.5, 1749.5, 628.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>A101 ． 3</td><td>[1702.0, 635.0, 1749.5, 646.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>A102</td><td>[1702.0, 653.0, 1737.0, 664.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>ARCHITECTURAL SITE PLAN</td><td>[1774.0, 596.0, 1981.0, 608.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>ENLARGED SITE PLAN S AN D DETAILS</td><td>[1774.0, 614.0, 2050.0, 626.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>MECHAN ℃ AL &amp; FI RST FLOOR PLANS</td><td>[1774.0, 650.5, 2043.5, 662.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>SECOND &amp; THIRD FLOOR PLAN S</td><td>[1774.0, 669.0, 2011.5, 680.5]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>ROOF PLANS</td><td>[1774.0, 687.0, 1870.0, 699.0]</td><td>title/sheet candidate</td></tr><tr><td>windows_ocr</td><td>MECHAN ℃ AL &amp; F 《 RST FLOOR EGRESS PLANS</td><td>[1774.0, 705.0, 2110.5, 717.0]</td><td>title/sheet candidate</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>处理耗时</h2>
+    <table><tbody><tr><td>cold_start_ms</td><td>0 ms</td></tr><tr><td>parse_ms</td><td>26015 ms</td></tr><tr><td>windows_ocr_ms</td><td>3550 ms</td></tr><tr><td>unlimited_ocr_ms</td><td>9203 ms</td></tr><tr><td>rule_ms</td><td>3 ms</td></tr><tr><td>model_first_call_ms</td><td>17740 ms</td></tr><tr><td>ai_ms</td><td>17740 ms</td></tr><tr><td>report_ms</td><td>3601 ms</td></tr><tr><td>total_ms</td><td>61736 ms</td></tr><tr><td>process_memory_mb</td><td>336.19 ms</td></tr><tr><td>artifact_disk_free_gb</td><td>248.89 ms</td></tr></tbody></table>
+  </section>
+</body>
+</html>

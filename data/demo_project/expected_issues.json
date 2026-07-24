@@ -1,0 +1,114 @@
+[
+  {
+    "expected_id": "EXP-001",
+    "rule_id": "DEMO-QUALITY-SHEET-NUMBER-001",
+    "title": "建筑图图号缺失",
+    "drawing_id": "A-PLAN-001",
+    "bbox": [
+      700,
+      490,
+      840,
+      525
+    ],
+    "severity": "high",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-002",
+    "rule_id": "DEMO-COORD-GRID-001",
+    "title": "建筑与结构轴网编号不一致",
+    "drawing_id": "S-PLAN-001",
+    "bbox": [
+      360,
+      70,
+      405,
+      530
+    ],
+    "severity": "high",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-003",
+    "rule_id": "DEMO-COORD-OPENING-001",
+    "title": "建筑洞口未在结构图体现",
+    "drawing_id": "A-PLAN-001",
+    "bbox": [
+      500,
+      90,
+      560,
+      120
+    ],
+    "severity": "high",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-004",
+    "rule_id": "DEMO-COORD-COLUMN-DOOR-001",
+    "title": "结构柱与建筑门洞冲突",
+    "drawing_id": "S-PLAN-001",
+    "bbox": [
+      260,
+      492,
+      330,
+      555
+    ],
+    "severity": "critical",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-005",
+    "rule_id": "DEMO-COORD-ELEC-DOOR-001",
+    "title": "配电箱位于门开启范围",
+    "drawing_id": "E-PLAN-001",
+    "bbox": [
+      275,
+      455,
+      320,
+      500
+    ],
+    "severity": "high",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-006",
+    "rule_id": "DEMO-ELEC-EQUIP-ID-001",
+    "title": "电气设备编号重复",
+    "drawing_id": "E-PLAN-001",
+    "bbox": [
+      420,
+      210,
+      540,
+      255
+    ],
+    "severity": "medium",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-007",
+    "rule_id": "DEMO-ELEC-EQUIP-MODEL-001",
+    "title": "电气设备型号缺失",
+    "drawing_id": "E-PLAN-001",
+    "bbox": [
+      420,
+      210,
+      455,
+      245
+    ],
+    "severity": "medium",
+    "must_detect": true
+  },
+  {
+    "expected_id": "EXP-008",
+    "rule_id": "DEMO-COORD-ELEVATION-001",
+    "title": "跨专业标高不一致",
+    "drawing_id": "S-PLAN-001",
+    "bbox": [
+      505,
+      210,
+      555,
+      260
+    ],
+    "severity": "medium",
+    "must_detect": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "url": "http://127.0.0.1:8010/",
+  "screenshot": "artifacts/browser-overlay.png",
+  "overlay": {
+    "width": 104.70361328125,
+    "height": 26.1759033203125,
+    "stageHasOverlay": true
+  },
+  "evidence": {
+    "width": 360,
+    "height": 19,
+    "src": "/artifacts/evidence/demo-industrial-workshop/ISS-DEMO-QUALITY-SHEET-NUMBER-001-68669-1.svg"
+  },
+  "ops": {
+    "width": 1440,
+    "height": 88,
+    "text": "定位 OCRpaddlebbox 已返回文档理解Unlimited-OCR / 本地unlimitedocrlocal:latest 真实可用视觉核验Moondream / 本地局部证据核验文本解释Qwen / 本地问题解释与建议规则引擎已运行12 项正式问题数据位置本地真实图纸 Hash 已记录"
+  },
+  "checks": {
+    "runtimeEvidenceRibbon": true,
+    "acceptanceStatusVisible": true,
+    "issueOverlayVisible": true,
+    "evidencePreviewVisible": true,
+    "ocrSourceVisible": true,
+    "modelBoundaryVisible": true
+  }
+}

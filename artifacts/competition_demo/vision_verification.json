@@ -1,0 +1,18 @@
+{
+  "verdict": "supports_issue",
+  "confidence": 0.68,
+  "observations": [
+    "0.7",
+    "0.81",
+    "0.78",
+    "0.87"
+  ],
+  "recommendation": "manual review recommendation",
+  "metadata": {
+    "provider": "ollama",
+    "fallback_used": false,
+    "raw_error": null,
+    "model": "moondream",
+    "modality": "vision"
+  }
+}

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>工智审图比赛演示 - Review Report</title>
+  <style>
+    body { font-family: Arial, "Microsoft YaHei", sans-serif; margin: 32px; color: #172033; }
+    h1, h2 { margin-bottom: 8px; }
+    .notice { border-left: 4px solid #b45309; background: #fff7ed; padding: 12px; margin: 16px 0; }
+    table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+    th, td { border: 1px solid #d5dbe5; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #eef2f7; }
+    .critical { color: #b91c1c; font-weight: bold; }
+    .high { color: #c2410c; font-weight: bold; }
+    .medium { color: #a16207; }
+    .low, .info { color: #475569; }
+    .evidence-img { width: 220px; border: 1px solid #cbd5e1; display: block; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>工智审图 Gongzhi Review - AI 辅助审图报告</h1>
+  <p>项目：工智审图比赛演示</p>
+  <div class="notice">AI 检测结果仅作为设计校核与人工审图辅助，最终结论应由具备相应资格的专业人员确认。当前规则为 MVP 演示规则，不等同于正式规范条文。</div>
+
+  <h2>审查摘要</h2>
+  <p>本次审查共发现12项问题，AI检测结果仅作为设计校核与人工审图辅助。</p>
+  <p>图纸：1；对象：328；规则：20；问题：12。</p>
+  <p>等级统计：{'medium': 1, 'low': 1, 'info': 10}</p>
+
+  <h2>图纸范围</h2>
+  <table><tr><th>专业</th><th>图名</th><th>图号</th><th>AI 抽取</th><th>文件</th></tr>
+  
+  <tr>
+    <td>architecture</td>
+    <td>STRUCTURAL TITLE SHEET</td>
+    <td>L-101</td>
+    <td>
+      专业：architecture / 0.95<br>
+      图号：L-101；比例：未抽取
+    </td>
+    <td>E:/Documents/工程/data/external_test/Rinker_001.pdf</td>
+  </tr>
+  
+  </table>
+
+  <h2>执行规则</h2>
+  <table><tr><th>规则</th><th>名称</th><th>边界说明</th></tr>
+  
+  <tr><td>DEMO-QUALITY-SHEET-NUMBER-001</td><td>图号必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-TITLE-001</td><td>图名必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-DISCIPLINE-001</td><td>专业识别检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-SCALE-001</td><td>比例必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-VERSION-001</td><td>版本号必填检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-QUALITY-DUPLICATE-SHEET-001</td><td>图纸重复检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-GRID-001</td><td>建筑结构轴网一致性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-OPENING-001</td><td>建筑结构洞口一致性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-COLUMN-DOOR-001</td><td>结构柱与建筑门洞冲突</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-ELEC-DOOR-001</td><td>电气设备与门开启范围冲突</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-ELEC-EQUIP-ID-001</td><td>电气设备编号唯一性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-ELEC-EQUIP-MODEL-001</td><td>电气设备型号必填</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-ELEVATION-001</td><td>跨专业标高一致性</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-COORD-ELEC-STRUCT-001</td><td>电气对象与结构构件冲突</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-ARCH-DOOR-WIDTH-001</td><td>门洞最小宽度演示检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-MATERIAL-REQUIRED-001</td><td>材料字段必填</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-LOW-CONFIDENCE-001</td><td>低置信度转人工复核</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-IFC-PROJECT-001</td><td>IFC 项目信息基础检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-IFC-SPATIAL-001</td><td>IFC 空间层级基础检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  <tr><td>DEMO-IFC-COMPONENT-001</td><td>IFC 构件数量基础检查</td><td>演示规则，非正式规范条文</td></tr>
+  
+  </table>
+
+  <h2>问题详情</h2>
+  <table><tr><th>ID</th><th>等级</th><th>问题</th><th>规则</th><th>图纸</th><th>定位</th><th>状态</th><th>证据与 AI 辅助核验</th></tr>
+  
+  <tr>
+    <td>ISS-DEMO-QUALITY-SCALE-001-44685</td>
+    <td class="medium">medium</td>
+    <td>STRUCTURAL TITLE SHEET比例缺失<br>图纸元数据字段 `scale` 未填写。<br><strong>AI 解释：</strong>图纸标题栏中未标注比例信息，可能导致尺寸判读歧义。<br><strong>复核建议：</strong>请人工核对原图或设计说明，补充缺失的比例标注（如1:100）。</td>
+    <td>DEMO-QUALITY-SCALE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[700.0, 490.0, 840.0, 525.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [700.0, 490.0, 840.0, 525.0]<br>视觉核验：supports_issue / 置信度 0.68<br>manual review recommendation<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-QUALITY-SCALE-001-44685-1.svg" alt="Evidence EV-DEMO-QUALITY-SCALE-001-0"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-QUALITY-SCALE-001-44685-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-QUALITY-VERSION-001-84997</td>
+    <td class="low">low</td>
+    <td>STRUCTURAL TITLE SHEET版本号缺失<br>图纸元数据字段 `version` 未填写。<br><strong>AI 解释：</strong>STRUCTURAL TITLE SHEET版本号缺失，风险等级为 low，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-QUALITY-VERSION-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[700.0, 490.0, 840.0, 525.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [700.0, 490.0, 840.0, 525.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-QUALITY-VERSION-001-84997-1.svg" alt="Evidence EV-DEMO-QUALITY-VERSION-001-0"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-QUALITY-VERSION-001-84997-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-10031</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>DLH 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2844.5, 2077.5, 2868.5, 2087.5]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2844.5, 2077.5, 2868.5, 2087.5]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10031-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10031-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-10106</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>MECHAN ℃ AL & F 《 RST FLOOR EGRESS PLANS 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[1774.0, 705.0, 2110.5, 717.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [1774.0, 705.0, 2110.5, 717.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10106-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10106-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-10677</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>PLUMBING SYMBOLS, NOTES, & DETAILS 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2276.5, 866.0, 2577.0, 880.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2276.5, 866.0, 2577.0, 880.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10677-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10677-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-10753</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>ELECTR ℃ AL SECOND & THIRD FLOOR 凵 GHTING 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2276.0, 1211.5, 2632.5, 1223.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2276.0, 1211.5, 2632.5, 1223.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10753-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-10753-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-11091</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>1843 39 DRIVE 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2766.5, 1337.0, 2842.0, 1345.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2766.5, 1337.0, 2842.0, 1345.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11091-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11091-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-11096</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>TAMPA, 亂 弱 607 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2766.0, 974.0, 2839.5, 983.5]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2766.0, 974.0, 2839.5, 983.5]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11096-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11096-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-11757</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>A001 TITLE SHEET 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[564.0, 178.0, 617.0, 188.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [564.0, 178.0, 617.0, 188.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11757-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11757-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-11877</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>0 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2925.5, 105.5, 2935.0, 115.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2925.5, 105.5, 2935.0, 115.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11877-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-11877-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-1229</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>SIGN DETAILS & SCHEDULE 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[1773.0, 1306.0, 1976.5, 1318.0]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [1773.0, 1306.0, 1976.5, 1318.0]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-1229-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-1229-1.png</td>
+  </tr>
+  
+  <tr>
+    <td>ISS-DEMO-LOW-CONFIDENCE-001-12558</td>
+    <td class="info">info</td>
+    <td>低置信度对象需人工复核<br>SO ． 0 解析置信度不足。<br><strong>AI 解释：</strong>低置信度对象需人工复核，风险等级为 info，需要由专业人员复核。<br><strong>复核建议：</strong>请结合原图、定位框和项目设计条件人工确认后再决定整改措施。</td>
+    <td>DEMO-LOW-CONFIDENCE-001</td>
+    <td>U-Rinker_001-d7c560</td>
+    <td>[2205.5, 384.5, 2235.5, 396.5]</td>
+    <td>pending</td>
+    <td>演示规则，非正式规范条文 [2205.5, 384.5, 2235.5, 396.5]<br>视觉核验：uncertain / 置信度 0.5<br>请由专业人员结合图纸原件复核该定位区域。<br><img class="evidence-img" src="/artifacts/competition_demo/evidence/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-12558-1.svg" alt="Evidence EV-DEMO-LOW-CONFIDENCE-001-1"><br>区域切片：artifacts/competition_demo/evidence_slices/competition-demo/ISS-DEMO-LOW-CONFIDENCE-001-12558-1.png</td>
+  </tr>
+  
+  </table>
+</body>
+</html>

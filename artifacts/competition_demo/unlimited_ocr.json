@@ -1,0 +1,1037 @@
+{
+  "blocks": [
+    {
+      "text": "M.E. RINKER, Sr. HALL",
+      "bbox": [
+        103.0,
+        118.0,
+        528.0,
+        214.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[103, 118, 528, 214]M.E. RINKER, Sr. HALL"
+      }
+    },
+    {
+      "text": "text [139, 212, 231, 235]UNIVERSITY OF",
+      "bbox": [
+        104.0,
+        211.0,
+        138.0,
+        255.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[104, 211, 138, 255]\ntext [139, 212, 231, 235]UNIVERSITY OF"
+      }
+    },
+    {
+      "text": "FLORIDA",
+      "bbox": [
+        140.0,
+        236.0,
+        207.0,
+        256.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[140, 236, 207, 256]FLORIDA"
+      }
+    },
+    {
+      "text": "100% CONSTRUCTION DOCUMENTS",
+      "bbox": [
+        103.0,
+        298.0,
+        362.0,
+        382.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[103, 298, 362, 382]100% CONSTRUCTION DOCUMENTS"
+      }
+    },
+    {
+      "text": "image [454, 258, 540, 303]",
+      "bbox": [
+        455.0,
+        211.0,
+        541.0,
+        255.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[455, 211, 541, 255]\nimage [454, 258, 540, 303]"
+      }
+    },
+    {
+      "text": "image [452, 354, 538, 399]",
+      "bbox": [
+        453.0,
+        306.0,
+        539.0,
+        351.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[453, 306, 539, 351]\nimage [452, 354, 538, 399]"
+      }
+    },
+    {
+      "text": "image [450, 449, 536, 494]",
+      "bbox": [
+        451.0,
+        402.0,
+        537.0,
+        447.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[451, 402, 537, 447]\nimage [450, 449, 536, 494]"
+      }
+    },
+    {
+      "text": "image [446, 544, 532, 589]",
+      "bbox": [
+        448.0,
+        497.0,
+        534.0,
+        542.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[448, 497, 534, 542]\nimage [446, 544, 532, 589]"
+      }
+    },
+    {
+      "text": "image [442, 640, 528, 685]",
+      "bbox": [
+        444.0,
+        592.0,
+        530.0,
+        637.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[444, 592, 530, 637]\nimage [442, 640, 528, 685]"
+      }
+    },
+    {
+      "text": "title [562, 117, 652, 137]DRAWING LIST",
+      "bbox": [
+        440.0,
+        688.0,
+        526.0,
+        733.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[440, 688, 526, 733]\ntitle [562, 117, 652, 137]DRAWING LIST"
+      }
+    },
+    {
+      "text": "TITLE",
+      "bbox": [
+        563.0,
+        164.0,
+        580.0,
+        174.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[563, 164, 580, 174]TITLE"
+      }
+    },
+    {
+      "text": "A001 TITLE SHEET",
+      "bbox": [
+        564.0,
+        178.0,
+        617.0,
+        188.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[564, 178, 617, 188]A001 TITLE SHEET"
+      }
+    },
+    {
+      "text": "LANDSCAPE",
+      "bbox": [
+        561.0,
+        201.0,
+        596.0,
+        211.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 201, 596, 211]LANDSCAPE"
+      }
+    },
+    {
+      "text": "AND/CREDITULAR",
+      "bbox": [
+        562.0,
+        261.0,
+        606.0,
+        270.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 261, 606, 270]AND/CREDITULAR"
+      }
+    },
+    {
+      "text": "A101 ARCHITECTURAL STEEL PLAN",
+      "bbox": [
+        561.0,
+        272.0,
+        660.0,
+        281.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 272, 660, 281]A101 ARCHITECTURAL STEEL PLAN"
+      }
+    },
+    {
+      "text": "A101-1 BRANDISED STE PLANS AND DETAILS",
+      "bbox": [
+        561.0,
+        283.0,
+        678.0,
+        292.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 283, 678, 292]A101-1 BRANDISED STE PLANS AND DETAILS"
+      }
+    },
+    {
+      "text": "A101-2 STE DETAILS",
+      "bbox": [
+        562.0,
+        293.0,
+        640.0,
+        302.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 293, 640, 302]A101-2 STE DETAILS"
+      }
+    },
+    {
+      "text": "A102 MECHANICAL A FIRST FLOOR PLANS",
+      "bbox": [
+        562.0,
+        303.0,
+        676.0,
+        312.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 303, 676, 312]A102 MECHANICAL A FIRST FLOOR PLANS"
+      }
+    },
+    {
+      "text": "A103 SECOND & THIRD FLOOR PLANS",
+      "bbox": [
+        561.0,
+        313.0,
+        661.0,
+        322.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 313, 661, 322]A103 SECOND & THIRD FLOOR PLANS"
+      }
+    },
+    {
+      "text": "A104 ROOF PLAN",
+      "bbox": [
+        561.0,
+        323.0,
+        636.0,
+        332.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 323, 636, 332]A104 ROOF PLAN"
+      }
+    },
+    {
+      "text": "A105 MECHANICAL A FIRST FLOOR PLANS",
+      "bbox": [
+        562.0,
+        333.0,
+        692.0,
+        342.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 333, 692, 342]A105 MECHANICAL A FIRST FLOOR PLANS"
+      }
+    },
+    {
+      "text": "A106 MECHANICAL A FIRST FLOOR GRIESPLANS",
+      "bbox": [
+        562.0,
+        343.0,
+        691.0,
+        352.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 343, 691, 352]A106 MECHANICAL A FIRST FLOOR GRIESPLANS"
+      }
+    },
+    {
+      "text": "A108 SECOND & THIRD FLOOR GRIESPLANS",
+      "bbox": [
+        561.0,
+        353.0,
+        693.0,
+        362.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 353, 693, 362]A108 SECOND & THIRD FLOOR GRIESPLANS"
+      }
+    },
+    {
+      "text": "A151 MECHANICAL A FIRST FLOOR CLEANING PLANS",
+      "bbox": [
+        561.0,
+        363.0,
+        692.0,
+        372.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 363, 692, 372]A151 MECHANICAL A FIRST FLOOR CLEANING PLANS"
+      }
+    },
+    {
+      "text": "A152 SECOND & THIRD FLOOR CIRCLING PLANS",
+      "bbox": [
+        562.0,
+        373.0,
+        691.0,
+        382.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 373, 691, 382]A152 SECOND & THIRD FLOOR CIRCLING PLANS"
+      }
+    },
+    {
+      "text": "A151 SECOND & THIRD FLOOR CIRCLING PLANS",
+      "bbox": [
+        562.0,
+        383.0,
+        676.0,
+        392.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 383, 676, 392]A151 SECOND & THIRD FLOOR CIRCLING PLANS"
+      }
+    },
+    {
+      "text": "A151 BUILDING ELEVATIONS",
+      "bbox": [
+        561.0,
+        393.0,
+        640.0,
+        402.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 393, 640, 402]A151 BUILDING ELEVATIONS"
+      }
+    },
+    {
+      "text": "A202 BLINDING ELEVATIONS",
+      "bbox": [
+        561.0,
+        403.0,
+        600.0,
+        412.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 403, 600, 412]A202 BLINDING ELEVATIONS"
+      }
+    },
+    {
+      "text": "A203",
+      "bbox": [
+        562.0,
+        413.0,
+        580.0,
+        421.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 413, 580, 421]A203"
+      }
+    },
+    {
+      "text": "A203 BLDING ELEVATING ELEVATIONS",
+      "bbox": [
+        562.0,
+        422.0,
+        660.0,
+        431.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 422, 660, 431]A203 BLDING ELEVATING ELEVATIONS"
+      }
+    },
+    {
+      "text": "A301 BUILDING ELEVATIONS",
+      "bbox": [
+        561.0,
+        432.0,
+        600.0,
+        441.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 432, 600, 441]A301 BUILDING ELEVATIONS"
+      }
+    },
+    {
+      "text": "A401",
+      "bbox": [
+        561.0,
+        442.0,
+        580.0,
+        451.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[561, 442, 580, 451]A401"
+      }
+    },
+    {
+      "text": "WALL SELECTIONS",
+      "bbox": [
+        562.0,
+        452.0,
+        616.0,
+        461.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 452, 616, 461]WALL SELECTIONS"
+      }
+    },
+    {
+      "text": "A401 BUILDING SELECTION",
+      "bbox": [
+        562.0,
+        462.0,
+        624.0,
+        471.0
+      ],
+      "confidence": null,
+      "page": 1,
+      "source": "unlimited_ocr",
+      "raw_output": {
+        "matched": "[562, 462, 624, 471]A401 BUILDING SELECTION"
+      }
+    }
+  ],
+  "results": [
+    {
+      "provider": "unlimited-ocr",
+      "available": true,
+      "blocks": [
+        {
+          "text": "M.E. RINKER, Sr. HALL",
+          "bbox": [
+            103.0,
+            118.0,
+            528.0,
+            214.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[103, 118, 528, 214]M.E. RINKER, Sr. HALL"
+          }
+        },
+        {
+          "text": "text [139, 212, 231, 235]UNIVERSITY OF",
+          "bbox": [
+            104.0,
+            211.0,
+            138.0,
+            255.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[104, 211, 138, 255]\ntext [139, 212, 231, 235]UNIVERSITY OF"
+          }
+        },
+        {
+          "text": "FLORIDA",
+          "bbox": [
+            140.0,
+            236.0,
+            207.0,
+            256.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[140, 236, 207, 256]FLORIDA"
+          }
+        },
+        {
+          "text": "100% CONSTRUCTION DOCUMENTS",
+          "bbox": [
+            103.0,
+            298.0,
+            362.0,
+            382.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[103, 298, 362, 382]100% CONSTRUCTION DOCUMENTS"
+          }
+        },
+        {
+          "text": "image [454, 258, 540, 303]",
+          "bbox": [
+            455.0,
+            211.0,
+            541.0,
+            255.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[455, 211, 541, 255]\nimage [454, 258, 540, 303]"
+          }
+        },
+        {
+          "text": "image [452, 354, 538, 399]",
+          "bbox": [
+            453.0,
+            306.0,
+            539.0,
+            351.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[453, 306, 539, 351]\nimage [452, 354, 538, 399]"
+          }
+        },
+        {
+          "text": "image [450, 449, 536, 494]",
+          "bbox": [
+            451.0,
+            402.0,
+            537.0,
+            447.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[451, 402, 537, 447]\nimage [450, 449, 536, 494]"
+          }
+        },
+        {
+          "text": "image [446, 544, 532, 589]",
+          "bbox": [
+            448.0,
+            497.0,
+            534.0,
+            542.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[448, 497, 534, 542]\nimage [446, 544, 532, 589]"
+          }
+        },
+        {
+          "text": "image [442, 640, 528, 685]",
+          "bbox": [
+            444.0,
+            592.0,
+            530.0,
+            637.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[444, 592, 530, 637]\nimage [442, 640, 528, 685]"
+          }
+        },
+        {
+          "text": "title [562, 117, 652, 137]DRAWING LIST",
+          "bbox": [
+            440.0,
+            688.0,
+            526.0,
+            733.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[440, 688, 526, 733]\ntitle [562, 117, 652, 137]DRAWING LIST"
+          }
+        },
+        {
+          "text": "TITLE",
+          "bbox": [
+            563.0,
+            164.0,
+            580.0,
+            174.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[563, 164, 580, 174]TITLE"
+          }
+        },
+        {
+          "text": "A001 TITLE SHEET",
+          "bbox": [
+            564.0,
+            178.0,
+            617.0,
+            188.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[564, 178, 617, 188]A001 TITLE SHEET"
+          }
+        },
+        {
+          "text": "LANDSCAPE",
+          "bbox": [
+            561.0,
+            201.0,
+            596.0,
+            211.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 201, 596, 211]LANDSCAPE"
+          }
+        },
+        {
+          "text": "AND/CREDITULAR",
+          "bbox": [
+            562.0,
+            261.0,
+            606.0,
+            270.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 261, 606, 270]AND/CREDITULAR"
+          }
+        },
+        {
+          "text": "A101 ARCHITECTURAL STEEL PLAN",
+          "bbox": [
+            561.0,
+            272.0,
+            660.0,
+            281.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 272, 660, 281]A101 ARCHITECTURAL STEEL PLAN"
+          }
+        },
+        {
+          "text": "A101-1 BRANDISED STE PLANS AND DETAILS",
+          "bbox": [
+            561.0,
+            283.0,
+            678.0,
+            292.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 283, 678, 292]A101-1 BRANDISED STE PLANS AND DETAILS"
+          }
+        },
+        {
+          "text": "A101-2 STE DETAILS",
+          "bbox": [
+            562.0,
+            293.0,
+            640.0,
+            302.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 293, 640, 302]A101-2 STE DETAILS"
+          }
+        },
+        {
+          "text": "A102 MECHANICAL A FIRST FLOOR PLANS",
+          "bbox": [
+            562.0,
+            303.0,
+            676.0,
+            312.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 303, 676, 312]A102 MECHANICAL A FIRST FLOOR PLANS"
+          }
+        },
+        {
+          "text": "A103 SECOND & THIRD FLOOR PLANS",
+          "bbox": [
+            561.0,
+            313.0,
+            661.0,
+            322.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 313, 661, 322]A103 SECOND & THIRD FLOOR PLANS"
+          }
+        },
+        {
+          "text": "A104 ROOF PLAN",
+          "bbox": [
+            561.0,
+            323.0,
+            636.0,
+            332.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 323, 636, 332]A104 ROOF PLAN"
+          }
+        },
+        {
+          "text": "A105 MECHANICAL A FIRST FLOOR PLANS",
+          "bbox": [
+            562.0,
+            333.0,
+            692.0,
+            342.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 333, 692, 342]A105 MECHANICAL A FIRST FLOOR PLANS"
+          }
+        },
+        {
+          "text": "A106 MECHANICAL A FIRST FLOOR GRIESPLANS",
+          "bbox": [
+            562.0,
+            343.0,
+            691.0,
+            352.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 343, 691, 352]A106 MECHANICAL A FIRST FLOOR GRIESPLANS"
+          }
+        },
+        {
+          "text": "A108 SECOND & THIRD FLOOR GRIESPLANS",
+          "bbox": [
+            561.0,
+            353.0,
+            693.0,
+            362.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 353, 693, 362]A108 SECOND & THIRD FLOOR GRIESPLANS"
+          }
+        },
+        {
+          "text": "A151 MECHANICAL A FIRST FLOOR CLEANING PLANS",
+          "bbox": [
+            561.0,
+            363.0,
+            692.0,
+            372.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 363, 692, 372]A151 MECHANICAL A FIRST FLOOR CLEANING PLANS"
+          }
+        },
+        {
+          "text": "A152 SECOND & THIRD FLOOR CIRCLING PLANS",
+          "bbox": [
+            562.0,
+            373.0,
+            691.0,
+            382.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 373, 691, 382]A152 SECOND & THIRD FLOOR CIRCLING PLANS"
+          }
+        },
+        {
+          "text": "A151 SECOND & THIRD FLOOR CIRCLING PLANS",
+          "bbox": [
+            562.0,
+            383.0,
+            676.0,
+            392.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 383, 676, 392]A151 SECOND & THIRD FLOOR CIRCLING PLANS"
+          }
+        },
+        {
+          "text": "A151 BUILDING ELEVATIONS",
+          "bbox": [
+            561.0,
+            393.0,
+            640.0,
+            402.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 393, 640, 402]A151 BUILDING ELEVATIONS"
+          }
+        },
+        {
+          "text": "A202 BLINDING ELEVATIONS",
+          "bbox": [
+            561.0,
+            403.0,
+            600.0,
+            412.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 403, 600, 412]A202 BLINDING ELEVATIONS"
+          }
+        },
+        {
+          "text": "A203",
+          "bbox": [
+            562.0,
+            413.0,
+            580.0,
+            421.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 413, 580, 421]A203"
+          }
+        },
+        {
+          "text": "A203 BLDING ELEVATING ELEVATIONS",
+          "bbox": [
+            562.0,
+            422.0,
+            660.0,
+            431.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 422, 660, 431]A203 BLDING ELEVATING ELEVATIONS"
+          }
+        },
+        {
+          "text": "A301 BUILDING ELEVATIONS",
+          "bbox": [
+            561.0,
+            432.0,
+            600.0,
+            441.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 432, 600, 441]A301 BUILDING ELEVATIONS"
+          }
+        },
+        {
+          "text": "A401",
+          "bbox": [
+            561.0,
+            442.0,
+            580.0,
+            451.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[561, 442, 580, 451]A401"
+          }
+        },
+        {
+          "text": "WALL SELECTIONS",
+          "bbox": [
+            562.0,
+            452.0,
+            616.0,
+            461.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 452, 616, 461]WALL SELECTIONS"
+          }
+        },
+        {
+          "text": "A401 BUILDING SELECTION",
+          "bbox": [
+            562.0,
+            462.0,
+            624.0,
+            471.0
+          ],
+          "confidence": null,
+          "page": 1,
+          "source": "unlimited_ocr",
+          "raw_output": {
+            "matched": "[562, 462, 624, 471]A401 BUILDING SELECTION"
+          }
+        }
+      ],
+      "elapsed_ms": 9202,
+      "error": null,
+      "warnings": [],
+      "supports_bbox": true,
+      "supports_confidence": false
+    }
+  ]
+}

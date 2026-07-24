@@ -1,0 +1,2179 @@
+{
+  "project_id": "demo-industrial-workshop",
+  "name": "工业厂房三专业审图 Demo",
+  "created_at": "2026-07-24T14:33:26.929124Z",
+  "drawings": [
+    {
+      "drawing_id": "A-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "discipline": "architecture",
+      "title": "工业厂房建筑平面图",
+      "sheet_number": null,
+      "file_type": "svg",
+      "file_path": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+      "scale": "1:100",
+      "version": "A",
+      "level": "1F",
+      "ai_classification": null,
+      "title_block": null
+    },
+    {
+      "drawing_id": "S-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "discipline": "structure",
+      "title": "工业厂房结构平面图",
+      "sheet_number": "S-PLAN-001",
+      "file_type": "svg",
+      "file_path": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+      "scale": "1:100",
+      "version": "A",
+      "level": "1F",
+      "ai_classification": null,
+      "title_block": null
+    },
+    {
+      "drawing_id": "E-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "discipline": "electrical",
+      "title": "工业厂房电气平面图",
+      "sheet_number": "E-PLAN-001",
+      "file_type": "svg",
+      "file_path": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+      "scale": "1:100",
+      "version": "A",
+      "level": "1F",
+      "ai_classification": null,
+      "title_block": null
+    }
+  ],
+  "objects": [
+    {
+      "object_id": "A-PLAN-001-grid-A",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "grid",
+      "label": "A",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          100,
+          80,
+          110,
+          520
+        ]
+      },
+      "bbox": [
+        100.0,
+        80.0,
+        110.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-grid-B",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "grid",
+      "label": "B",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          380,
+          80,
+          390,
+          520
+        ]
+      },
+      "bbox": [
+        380.0,
+        80.0,
+        390.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-grid-C",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "grid",
+      "label": "C",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          660,
+          80,
+          670,
+          520
+        ]
+      },
+      "bbox": [
+        660.0,
+        80.0,
+        670.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-wall-W1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "wall",
+      "label": "W1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          90,
+          90,
+          680,
+          120
+        ]
+      },
+      "bbox": [
+        90.0,
+        90.0,
+        680.0,
+        120.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "material": "concrete"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-wall-W2",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "wall",
+      "label": "W2",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          90,
+          500,
+          680,
+          530
+        ]
+      },
+      "bbox": [
+        90.0,
+        500.0,
+        680.0,
+        530.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "material": "concrete"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-door-D-101",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "door",
+      "label": "D-101",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          250,
+          500,
+          325,
+          530
+        ]
+      },
+      "bbox": [
+        250.0,
+        500.0,
+        325.0,
+        530.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "swing_bbox": [
+          250,
+          430,
+          340,
+          530
+        ],
+        "width": 750
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-opening-OP-1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "opening",
+      "label": "OP-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          500,
+          90,
+          560,
+          120
+        ]
+      },
+      "bbox": [
+        500.0,
+        90.0,
+        560.0,
+        120.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "width": 600,
+        "height": 400
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-room-配电间",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "room",
+      "label": "配电间",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          405,
+          130,
+          650,
+          490
+        ]
+      },
+      "bbox": [
+        405.0,
+        130.0,
+        650.0,
+        490.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-text-比例-1:100",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "比例 1:100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          500,
+          800,
+          520
+        ]
+      },
+      "bbox": [
+        710.0,
+        500.0,
+        800.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "A-PLAN-001-text-版本-A",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "A-PLAN-001",
+      "discipline": "architecture",
+      "object_type": "text",
+      "label": "版本 A",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          530,
+          800,
+          550
+        ]
+      },
+      "bbox": [
+        710.0,
+        530.0,
+        800.0,
+        550.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/architecture/architecture_plan.svg",
+        "page": 1,
+        "layer": "architecture",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-grid-A",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "grid",
+      "label": "A",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          100,
+          80,
+          110,
+          520
+        ]
+      },
+      "bbox": [
+        100.0,
+        80.0,
+        110.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-grid-B1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "grid",
+      "label": "B1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          380,
+          80,
+          390,
+          520
+        ]
+      },
+      "bbox": [
+        380.0,
+        80.0,
+        390.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-grid-C",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "grid",
+      "label": "C",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          660,
+          80,
+          670,
+          520
+        ]
+      },
+      "bbox": [
+        660.0,
+        80.0,
+        670.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-column-KZ-1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "column",
+      "label": "KZ-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          260,
+          492,
+          330,
+          555
+        ]
+      },
+      "bbox": [
+        260.0,
+        492.0,
+        330.0,
+        555.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "material": "C30"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-column-KZ-2",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "column",
+      "label": "KZ-2",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          505,
+          210,
+          555,
+          260
+        ]
+      },
+      "bbox": [
+        505.0,
+        210.0,
+        555.0,
+        260.0
+      ],
+      "level": "1F",
+      "elevation": 0.3,
+      "dimensions": {},
+      "properties": {
+        "material": "C30"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-opening-OP-2",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "opening",
+      "label": "OP-2",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          610,
+          90,
+          660,
+          120
+        ]
+      },
+      "bbox": [
+        610.0,
+        90.0,
+        660.0,
+        120.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "width": 500,
+        "height": 400
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-text-结构平面图",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "text",
+      "label": "结构平面图",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          470,
+          820,
+          490
+        ]
+      },
+      "bbox": [
+        710.0,
+        470.0,
+        820.0,
+        490.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-text-S-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "text",
+      "label": "S-PLAN-001",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          500,
+          820,
+          520
+        ]
+      },
+      "bbox": [
+        710.0,
+        500.0,
+        820.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-text-比例-1:100",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "text",
+      "label": "比例 1:100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          530,
+          820,
+          550
+        ]
+      },
+      "bbox": [
+        710.0,
+        530.0,
+        820.0,
+        550.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "S-PLAN-001-text-版本-A",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "S-PLAN-001",
+      "discipline": "structure",
+      "object_type": "text",
+      "label": "版本 A",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          560,
+          820,
+          580
+        ]
+      },
+      "bbox": [
+        710.0,
+        560.0,
+        820.0,
+        580.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/structure/structure_plan.svg",
+        "page": 1,
+        "layer": "structure",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-grid-A",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "grid",
+      "label": "A",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          100,
+          80,
+          110,
+          520
+        ]
+      },
+      "bbox": [
+        100.0,
+        80.0,
+        110.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-grid-B",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "grid",
+      "label": "B",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          380,
+          80,
+          390,
+          520
+        ]
+      },
+      "bbox": [
+        380.0,
+        80.0,
+        390.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-grid-C",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "grid",
+      "label": "C",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          660,
+          80,
+          670,
+          520
+        ]
+      },
+      "bbox": [
+        660.0,
+        80.0,
+        670.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-equipment-DB-1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "equipment",
+      "label": "DB-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          275,
+          455,
+          320,
+          500
+        ]
+      },
+      "bbox": [
+        275.0,
+        455.0,
+        320.0,
+        500.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "model": "PXTR",
+        "install_height": 1.4,
+        "equipment_type": "distribution_box"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-equipment-M-1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "equipment",
+      "label": "M-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          420,
+          210,
+          455,
+          245
+        ]
+      },
+      "bbox": [
+        420.0,
+        210.0,
+        455.0,
+        245.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "model": "",
+        "install_height": 1.2,
+        "equipment_type": "motor"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-equipment-M-1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "equipment",
+      "label": "M-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          505,
+          220,
+          540,
+          255
+        ]
+      },
+      "bbox": [
+        505.0,
+        220.0,
+        540.0,
+        255.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "model": "MTR-22",
+        "install_height": 1.2,
+        "equipment_type": "motor"
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-opening-EO-1",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "opening",
+      "label": "EO-1",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          505,
+          210,
+          555,
+          260
+        ]
+      },
+      "bbox": [
+        505.0,
+        210.0,
+        555.0,
+        260.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {
+        "width": 500,
+        "height": 400
+      },
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-text-电气平面图",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "电气平面图",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          470,
+          820,
+          490
+        ]
+      },
+      "bbox": [
+        710.0,
+        470.0,
+        820.0,
+        490.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-text-E-PLAN-001",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "E-PLAN-001",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          500,
+          820,
+          520
+        ]
+      },
+      "bbox": [
+        710.0,
+        500.0,
+        820.0,
+        520.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-text-比例-1:100",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "比例 1:100",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          530,
+          820,
+          550
+        ]
+      },
+      "bbox": [
+        710.0,
+        530.0,
+        820.0,
+        550.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    },
+    {
+      "object_id": "E-PLAN-001-text-版本-A",
+      "project_id": "demo-industrial-workshop",
+      "drawing_id": "E-PLAN-001",
+      "discipline": "electrical",
+      "object_type": "text",
+      "label": "版本 A",
+      "geometry": {
+        "type": "bbox",
+        "coordinates": [
+          710,
+          560,
+          820,
+          580
+        ]
+      },
+      "bbox": [
+        710.0,
+        560.0,
+        820.0,
+        580.0
+      ],
+      "level": "1F",
+      "elevation": 0.0,
+      "dimensions": {},
+      "properties": {},
+      "source": {
+        "file": "E:/Documents/工程/data/demo_project/electrical/electrical_plan.svg",
+        "page": 1,
+        "layer": "electrical",
+        "parser": "demo_svg_metadata",
+        "confidence": 1.0
+      }
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "ISS-DEMO-QUALITY-SHEET-NUMBER-001-81208",
+      "rule_id": "DEMO-QUALITY-SHEET-NUMBER-001",
+      "category": "quality",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "high",
+      "title": "工业厂房建筑平面图图号缺失",
+      "description": "图纸元数据字段 `sheet_number` 未填写。",
+      "drawing_refs": [
+        "A-PLAN-001"
+      ],
+      "object_refs": [],
+      "location": {
+        "grid": null,
+        "level": null,
+        "bbox": [
+          700.0,
+          490.0,
+          840.0,
+          525.0
+        ]
+      },
+      "detected_values": {
+        "sheet_number": null
+      },
+      "required_values": {
+        "sheet_number": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-QUALITY-SHEET-NUMBER-001-0",
+          "drawing_id": "A-PLAN-001",
+          "object_ids": [],
+          "bbox": [
+            700.0,
+            490.0,
+            840.0,
+            525.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-QUALITY-SHEET-NUMBER-001-81208-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-QUALITY-SHEET-NUMBER-001-81208-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[700.0, 490.0, 840.0, 525.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "工业厂房建筑平面图图号缺失，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.929124Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-GRID-001-25802",
+      "rule_id": "DEMO-COORD-GRID-001",
+      "category": "coordination",
+      "disciplines": [
+        "architecture",
+        "structure"
+      ],
+      "severity": "high",
+      "title": "建筑与结构轴网编号不一致",
+      "description": "结构轴网编号未能与建筑轴网集合一致。",
+      "drawing_refs": [
+        "S-PLAN-001"
+      ],
+      "object_refs": [
+        "S-PLAN-001-grid-B1"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          380.0,
+          80.0,
+          390.0,
+          520.0
+        ]
+      },
+      "detected_values": {
+        "architecture": [
+          "A",
+          "B",
+          "C"
+        ],
+        "structure": [
+          "A",
+          "B1",
+          "C"
+        ]
+      },
+      "required_values": {
+        "labels_match": true
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-GRID-001-1",
+          "drawing_id": "S-PLAN-001",
+          "object_ids": [
+            "S-PLAN-001-grid-B1"
+          ],
+          "bbox": [
+            380.0,
+            80.0,
+            390.0,
+            520.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-GRID-001-25802-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-GRID-001-25802-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[380.0, 80.0, 390.0, 520.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "建筑与结构轴网编号不一致，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-OPENING-001-39739",
+      "rule_id": "DEMO-COORD-OPENING-001",
+      "category": "coordination",
+      "disciplines": [
+        "architecture",
+        "structure"
+      ],
+      "severity": "high",
+      "title": "建筑洞口未在结构图体现",
+      "description": "建筑洞口 OP-1 未匹配到结构洞口。",
+      "drawing_refs": [
+        "A-PLAN-001"
+      ],
+      "object_refs": [
+        "A-PLAN-001-opening-OP-1"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          500.0,
+          90.0,
+          560.0,
+          120.0
+        ]
+      },
+      "detected_values": {
+        "opening": "OP-1"
+      },
+      "required_values": {
+        "structure_opening_within": 40.0
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-OPENING-001-1",
+          "drawing_id": "A-PLAN-001",
+          "object_ids": [
+            "A-PLAN-001-opening-OP-1"
+          ],
+          "bbox": [
+            500.0,
+            90.0,
+            560.0,
+            120.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-OPENING-001-39739-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-OPENING-001-39739-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[500.0, 90.0, 560.0, 120.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "建筑洞口未在结构图体现，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-COLUMN-DOOR-001-84392",
+      "rule_id": "DEMO-COORD-COLUMN-DOOR-001",
+      "category": "coordination",
+      "disciplines": [
+        "architecture",
+        "structure"
+      ],
+      "severity": "critical",
+      "title": "结构柱与建筑门洞冲突",
+      "description": "结构柱 KZ-1 与建筑门洞 D-101 平面范围重叠。",
+      "drawing_refs": [
+        "S-PLAN-001",
+        "A-PLAN-001"
+      ],
+      "object_refs": [
+        "S-PLAN-001-column-KZ-1",
+        "A-PLAN-001-door-D-101"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          260.0,
+          492.0,
+          330.0,
+          555.0
+        ]
+      },
+      "detected_values": {
+        "column": "KZ-1",
+        "door": "D-101"
+      },
+      "required_values": {
+        "intersection": false
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-COLUMN-DOOR-001-2",
+          "drawing_id": "S-PLAN-001",
+          "object_ids": [
+            "S-PLAN-001-column-KZ-1",
+            "A-PLAN-001-door-D-101"
+          ],
+          "bbox": [
+            260.0,
+            492.0,
+            330.0,
+            555.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-COLUMN-DOOR-001-84392-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-COLUMN-DOOR-001-84392-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[260.0, 492.0, 330.0, 555.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "结构柱与建筑门洞冲突，风险等级为 critical，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.98,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-ELEC-DOOR-001-90468",
+      "rule_id": "DEMO-COORD-ELEC-DOOR-001",
+      "category": "coordination",
+      "disciplines": [
+        "architecture",
+        "electrical"
+      ],
+      "severity": "high",
+      "title": "配电箱位于门开启范围",
+      "description": "设备 DB-1 与门 D-101 开启范围冲突。",
+      "drawing_refs": [
+        "E-PLAN-001",
+        "A-PLAN-001"
+      ],
+      "object_refs": [
+        "E-PLAN-001-equipment-DB-1",
+        "A-PLAN-001-door-D-101"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          275.0,
+          455.0,
+          320.0,
+          500.0
+        ]
+      },
+      "detected_values": {
+        "equipment": "DB-1"
+      },
+      "required_values": {
+        "outside_door_swing": true
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-ELEC-DOOR-001-2",
+          "drawing_id": "E-PLAN-001",
+          "object_ids": [
+            "E-PLAN-001-equipment-DB-1",
+            "A-PLAN-001-door-D-101"
+          ],
+          "bbox": [
+            275.0,
+            455.0,
+            320.0,
+            500.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-DOOR-001-90468-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-DOOR-001-90468-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[275.0, 455.0, 320.0, 500.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "配电箱位于门开启范围，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-ELEC-EQUIP-ID-001-56898",
+      "rule_id": "DEMO-ELEC-EQUIP-ID-001",
+      "category": "compliance",
+      "disciplines": [
+        "electrical"
+      ],
+      "severity": "medium",
+      "title": "电气设备编号重复",
+      "description": "电气设备编号 M-1 出现 2 次。",
+      "drawing_refs": [
+        "E-PLAN-001"
+      ],
+      "object_refs": [
+        "E-PLAN-001-equipment-M-1",
+        "E-PLAN-001-equipment-M-1"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          420.0,
+          210.0,
+          540.0,
+          255.0
+        ]
+      },
+      "detected_values": {
+        "label": "M-1",
+        "count": 2
+      },
+      "required_values": {
+        "unique": true
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-ELEC-EQUIP-ID-001-2",
+          "drawing_id": "E-PLAN-001",
+          "object_ids": [
+            "E-PLAN-001-equipment-M-1",
+            "E-PLAN-001-equipment-M-1"
+          ],
+          "bbox": [
+            420.0,
+            210.0,
+            540.0,
+            255.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-ID-001-56898-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-ID-001-56898-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[420.0, 210.0, 540.0, 255.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "电气设备编号重复，风险等级为 medium，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-ELEC-EQUIP-MODEL-001-59952",
+      "rule_id": "DEMO-ELEC-EQUIP-MODEL-001",
+      "category": "compliance",
+      "disciplines": [
+        "electrical"
+      ],
+      "severity": "medium",
+      "title": "电气设备型号缺失",
+      "description": "电气设备 M-1 缺少 型号。",
+      "drawing_refs": [
+        "E-PLAN-001"
+      ],
+      "object_refs": [
+        "E-PLAN-001-equipment-M-1"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          420.0,
+          210.0,
+          455.0,
+          245.0
+        ]
+      },
+      "detected_values": {
+        "model": ""
+      },
+      "required_values": {
+        "model": "required"
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-ELEC-EQUIP-MODEL-001-1",
+          "drawing_id": "E-PLAN-001",
+          "object_ids": [
+            "E-PLAN-001-equipment-M-1"
+          ],
+          "bbox": [
+            420.0,
+            210.0,
+            455.0,
+            245.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-MODEL-001-59952-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-ELEC-EQUIP-MODEL-001-59952-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[420.0, 210.0, 455.0, 245.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "电气设备型号缺失，风险等级为 medium，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-ELEVATION-001-19558",
+      "rule_id": "DEMO-COORD-ELEVATION-001",
+      "category": "coordination",
+      "disciplines": [
+        "architecture",
+        "structure",
+        "electrical"
+      ],
+      "severity": "medium",
+      "title": "跨专业标高不一致",
+      "description": "KZ-2 标高 0.3 与 1F 基准不一致。",
+      "drawing_refs": [
+        "S-PLAN-001"
+      ],
+      "object_refs": [
+        "S-PLAN-001-column-KZ-2"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          505.0,
+          210.0,
+          555.0,
+          260.0
+        ]
+      },
+      "detected_values": {
+        "elevation": 0.3
+      },
+      "required_values": {
+        "elevation": 0.0
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-ELEVATION-001-1",
+          "drawing_id": "S-PLAN-001",
+          "object_ids": [
+            "S-PLAN-001-column-KZ-2"
+          ],
+          "bbox": [
+            505.0,
+            210.0,
+            555.0,
+            260.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEVATION-001-19558-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEVATION-001-19558-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[505.0, 210.0, 555.0, 260.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "跨专业标高不一致，风险等级为 medium，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-ELEC-STRUCT-001-79835",
+      "rule_id": "DEMO-COORD-ELEC-STRUCT-001",
+      "category": "coordination",
+      "disciplines": [
+        "structure",
+        "electrical"
+      ],
+      "severity": "high",
+      "title": "电气对象与结构构件冲突",
+      "description": "电气对象 DB-1 与结构柱 KZ-1 冲突。",
+      "drawing_refs": [
+        "E-PLAN-001",
+        "S-PLAN-001"
+      ],
+      "object_refs": [
+        "E-PLAN-001-equipment-DB-1",
+        "S-PLAN-001-column-KZ-1"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          275.0,
+          455.0,
+          320.0,
+          500.0
+        ]
+      },
+      "detected_values": {
+        "electrical": "DB-1",
+        "structure": "KZ-1"
+      },
+      "required_values": {
+        "intersection": false
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-ELEC-STRUCT-001-2",
+          "drawing_id": "E-PLAN-001",
+          "object_ids": [
+            "E-PLAN-001-equipment-DB-1",
+            "S-PLAN-001-column-KZ-1"
+          ],
+          "bbox": [
+            275.0,
+            455.0,
+            320.0,
+            500.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-79835-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-79835-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[275.0, 455.0, 320.0, 500.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "电气对象与结构构件冲突，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-ELEC-STRUCT-001-22261",
+      "rule_id": "DEMO-COORD-ELEC-STRUCT-001",
+      "category": "coordination",
+      "disciplines": [
+        "structure",
+        "electrical"
+      ],
+      "severity": "high",
+      "title": "电气对象与结构构件冲突",
+      "description": "电气对象 M-1 与结构柱 KZ-2 冲突。",
+      "drawing_refs": [
+        "E-PLAN-001",
+        "S-PLAN-001"
+      ],
+      "object_refs": [
+        "E-PLAN-001-equipment-M-1",
+        "S-PLAN-001-column-KZ-2"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          505.0,
+          220.0,
+          540.0,
+          255.0
+        ]
+      },
+      "detected_values": {
+        "electrical": "M-1",
+        "structure": "KZ-2"
+      },
+      "required_values": {
+        "intersection": false
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-ELEC-STRUCT-001-2",
+          "drawing_id": "E-PLAN-001",
+          "object_ids": [
+            "E-PLAN-001-equipment-M-1",
+            "S-PLAN-001-column-KZ-2"
+          ],
+          "bbox": [
+            505.0,
+            220.0,
+            540.0,
+            255.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-22261-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-22261-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[505.0, 220.0, 540.0, 255.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "电气对象与结构构件冲突，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-COORD-ELEC-STRUCT-001-42520",
+      "rule_id": "DEMO-COORD-ELEC-STRUCT-001",
+      "category": "coordination",
+      "disciplines": [
+        "structure",
+        "electrical"
+      ],
+      "severity": "high",
+      "title": "电气对象与结构构件冲突",
+      "description": "电气对象 EO-1 与结构柱 KZ-2 冲突。",
+      "drawing_refs": [
+        "E-PLAN-001",
+        "S-PLAN-001"
+      ],
+      "object_refs": [
+        "E-PLAN-001-opening-EO-1",
+        "S-PLAN-001-column-KZ-2"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          505.0,
+          210.0,
+          555.0,
+          260.0
+        ]
+      },
+      "detected_values": {
+        "electrical": "EO-1",
+        "structure": "KZ-2"
+      },
+      "required_values": {
+        "intersection": false
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-COORD-ELEC-STRUCT-001-2",
+          "drawing_id": "E-PLAN-001",
+          "object_ids": [
+            "E-PLAN-001-opening-EO-1",
+            "S-PLAN-001-column-KZ-2"
+          ],
+          "bbox": [
+            505.0,
+            210.0,
+            555.0,
+            260.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-42520-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-COORD-ELEC-STRUCT-001-42520-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[505.0, 210.0, 555.0, 260.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "电气对象与结构构件冲突，风险等级为 high，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    },
+    {
+      "issue_id": "ISS-DEMO-ARCH-DOOR-WIDTH-001-4253",
+      "rule_id": "DEMO-ARCH-DOOR-WIDTH-001",
+      "category": "compliance",
+      "disciplines": [
+        "architecture"
+      ],
+      "severity": "low",
+      "title": "门洞宽度低于演示阈值",
+      "description": "门洞 D-101 宽度 750.0 小于演示阈值。",
+      "drawing_refs": [
+        "A-PLAN-001"
+      ],
+      "object_refs": [
+        "A-PLAN-001-door-D-101"
+      ],
+      "location": {
+        "grid": null,
+        "level": "1F",
+        "bbox": [
+          250.0,
+          500.0,
+          325.0,
+          530.0
+        ]
+      },
+      "detected_values": {
+        "width": 750.0
+      },
+      "required_values": {
+        "min_width": 800.0
+      },
+      "evidence": [
+        {
+          "evidence_id": "EV-DEMO-ARCH-DOOR-WIDTH-001-1",
+          "drawing_id": "A-PLAN-001",
+          "object_ids": [
+            "A-PLAN-001-door-D-101"
+          ],
+          "bbox": [
+            250.0,
+            500.0,
+            325.0,
+            530.0
+          ],
+          "note": "演示规则，非正式规范条文",
+          "file": "artifacts/evidence/demo-industrial-workshop/ISS-DEMO-ARCH-DOOR-WIDTH-001-4253-1.svg",
+          "region_file": "artifacts/evidence_slices/demo-industrial-workshop/ISS-DEMO-ARCH-DOOR-WIDTH-001-4253-1.svg",
+          "ai_verification": {
+            "verdict": "uncertain",
+            "confidence": 0.5,
+            "observations": [
+              "已生成证据区域：[250.0, 500.0, 325.0, 530.0]",
+              "Mock 模式不读取真实图像内容。"
+            ],
+            "recommendation": "请由专业人员结合图纸原件复核该定位区域。",
+            "metadata": {
+              "provider": "mock",
+              "fallback_used": false,
+              "raw_error": null,
+              "model": null,
+              "modality": "vision"
+            }
+          }
+        }
+      ],
+      "ai_explanation": {
+        "summary": "门洞宽度低于演示阈值，风险等级为 low，需要由专业人员复核。",
+        "recommendation": "请结合原图、定位框和项目设计条件人工确认后再决定整改措施。",
+        "metadata": {
+          "provider": "mock",
+          "fallback_used": false,
+          "raw_error": null,
+          "model": null,
+          "modality": "text"
+        }
+      },
+      "confidence": 0.95,
+      "review_status": "pending",
+      "review_note": null,
+      "generated_by": "rule_engine",
+      "created_at": "2026-07-24T14:33:26.930125Z"
+    }
+  ],
+  "report_path": "E:/Documents/工程/artifacts/demo_report.html"
+}
